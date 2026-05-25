@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MD Solutions</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="shortcut icon" href="mdsolutions_favicon.png" type="image/x-icon">
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    background:#fff;
+    padding:22px 0;
+    box-shadow:none;
+    z-index:999;
+}
+
+.navbar-brand img{
+    width:200px;
+}
+
+.navbar-nav{
+    gap:18px;
+}
+
+.nav-link{
+    color:#19b79b !important;
+    font-size:18px;
+    font-weight:400;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-link:hover{
+    color:#15a88e !important;
+}
+
+.nav-link.active::after{
+    content:'';
+    position:absolute;
+    bottom:-8px;
+    left:0;
+    width:100%;
+    height:2px;
+    background:#19b79b;
+}
+
+.dropdown-toggle::after{
+    margin-left:8px;
+    vertical-align:middle;
+}
+
+.call-btn{
+    background:#18b79b;
+    color:#fff;
+    padding:16px 48px;
+    border-radius:50px;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:500;
+    transition:.3s;
+    display:inline-block;
+}
+
+.call-btn:hover{
+    background:#119b83;
+    color:#fff;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section{
+    position:relative;
+    width:100%;
+    min-height:780px;
+    background:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop') center center/cover no-repeat;
+    display:flex;
+    align-items:center;
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.58);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:1100px;
+    padding-top:30px;
+}
+
+.hero-title{
+    color:#fff;
+    font-size:88px;
+    line-height:1.08;
+    font-weight:700;
+    margin-bottom:28px;
+}
+
+.hero-text{
+    color:#fff;
+    font-size:24px;
+    line-height:1.7;
+    max-width:1250px;
+    margin-bottom:45px;
+    font-weight:400;
+}
+
+.hero-btn{
+    background:#18b79b;
+    color:#fff;
+    border:none;
+    padding:20px 55px;
+    border-radius:60px;
+    font-size:22px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.hero-btn:hover{
+    background:#119b83;
+}
+
+    .refund-section{
+        padding:80px 0;
+        background:#f8f9fa;
+        color:#12232e;
+    }
+
+    .refund-section .section-title{
+        font-size:42px;
+        line-height:1.1;
+        font-weight:700;
+        margin-bottom:20px;
+        color:#071300;
+    }
+
+    .refund-section .section-text{
+        font-size:20px;
+        line-height:1.9;
+        margin-bottom:32px;
+        max-width:900px;
+    }
+
+    .refund-section h3{
+        font-size:28px;
+        margin-bottom:18px;
+        color:#0d3c26;
+    }
+
+    .refund-section p{
+        font-size:18px;
+        line-height:1.9;
+        margin-bottom:20px;
+        color:#2b3d45;
+    }
+
+    .refund-section ul{
+        list-style: disc inside;
+        margin-bottom:32px;
+        color:#2b3d45;
+    }
+
+    .refund-section ul li{
+        margin-bottom:12px;
+        font-size:18px;
+        line-height:1.9;
+    }
+
+     
+
+    .hero-title{
+        font-size:62px;
+    }
+
+    .hero-text{
+        font-size:21px;
+    }
+
+
+
+@media(max-width:991px){
+
+    .navbar{
+        padding:18px 0;
+    }
+
+    .navbar-collapse{
+        margin-top:20px;
+    }
+
+    .navbar-nav{
+        gap:10px;
+    }
+
+    .call-btn{
+        margin-top:15px;
+        width:100%;
+        text-align:center;
+    }
+
+    .hero-section{
+        min-height:700px;
+        text-align:center;
+    }
+
+    .hero-content{
+        margin:auto;
+    }
+
+    .hero-title{
+        font-size:52px;
+    }
+
+    .hero-text{
+        font-size:20px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero-section{
+        min-height:650px;
+    }
+
+    .hero-title{
+        font-size:42px;
+    }
+
+    .hero-text{
+        font-size:18px;
+        line-height:1.6;
+    }
+
+    .hero-btn{
+        width:100%;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .navbar-brand img{
+        width:120px;
+    }
+
+    .hero-title{
+        font-size:34px;
+        line-height:1.2;
+    }
+
+    .hero-text{
+        font-size:16px;
+    }
+
+    .hero-section{
+        padding:80px 0;
+        min-height:auto;
+    }
+
+}
+
+/* =========================
+   FOOTER SECTION
+========================= */
+
+.footer-dark-section{
+    position:relative;
+    width:100%;
+    background:#071300;
+    overflow:hidden;
+    padding-top:55px;
+}
+
+/* =========================
+   BACKGROUND SHAPE
+========================= */
+
+.footer-shape{
+    position:absolute;
+    left:-60px;
+    top:35px;
+    opacity:0.06;
+    z-index:1;
+}
+
+.footer-shape img{
+    width:520px;
+}
+
+/* =========================
+   FOOTER ROW
+========================= */
+
+.footer-row{
+    position:relative;
+    z-index:3;
+    padding:0 55px 28px;
+}
+
+/* =========================
+   FOOTER ABOUT
+========================= */
+
+.footer-logo{
+    display:inline-block;
+    margin-bottom:32px;
+}
+
+.footer-logo img{
+    width:420px;
+    max-width:100%;
+}
+
+.footer-about p{
+    color:#ffffff;
+    font-size:24px;
+    line-height:1.65;
+    font-weight:400;
+    max-width:500px;
+    margin-bottom:42px;
+}
+
+/* =========================
+   SOCIALS
+========================= */
+
+.footer-socials{
+    display:flex;
+    align-items:center;
+    gap:38px;
+}
+
+.footer-socials a{
+    color:#9cf5de;
+    font-size:56px;
+    transition:0.3s ease;
+}
+
+.footer-socials a:hover{
+    color:#1db192;
+}
+
+/* =========================
+   TITLES
+========================= */
+
+.footer-links h3,
+.footer-refund-policy h3{
+    color:#8ff0db;
+    font-size:56px;
+    font-weight:700;
+    margin-bottom:40px;
+    line-height:1.1;
+}
+
+/* =========================
+   QUICK LINKS
+========================= */
+
+.footer-links ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.footer-links ul li{
+    margin-bottom:24px;
+}
+
+.footer-links ul li a{
+    color:#ffffff;
+    text-decoration:none;
+    font-size:26px;
+    font-weight:400;
+    transition:0.3s ease;
+    display:inline-flex;
+    align-items:center;
+    justify-content:space-between;
+    width:100%;
+}
+
+.footer-links ul li a.active{
+    color:#1db192;
+}
+
+.footer-links ul .footer-submenu{
+    list-style:none;
+    margin-top:12px;
+    margin-left:0;
+    padding-left:18px;
+    opacity:0;
+    max-height:0;
+    overflow:hidden;
+    transition:0.3s ease;
+}
+
+.footer-links ul li.open > .footer-submenu{
+    opacity:1;
+    max-height:999px;
+}
+
+.footer-links ul .footer-submenu{
+    transition:opacity 0.3s ease, max-height 0.3s ease;
+}
+
+.footer-links ul .footer-submenu li{
+    margin-bottom:12px;
+}
+
+.footer-links ul .footer-submenu li a{
+    color:#d6f7ee;
+    font-size:20px;
+    display:block;
+}
+
+.footer-links ul .footer-submenu li a:hover{
+    color:#1db192;
+}
+
+.footer-links ul li > a span{
+    margin-left:18px;
+    transition:transform 0.3s ease;
+}
+
+.footer-links ul li.open > a span{
+    transform:rotate(180deg);
+}
+.footer-links ul li a span{
+    font-size:14px;
+    margin-left:18px;
+    position:relative;
+    top:-2px;
+}
+
+.footer-links ul li a:hover{
+    color:#1db192;
+}
+
+/* =========================
+   refund-policy
+========================= */
+
+.footer-refund-policy ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.footer-refund-policy ul li{
+    color:#ffffff;
+    font-size:24px;
+    line-height:1.75;
+    margin-bottom:28px;
+    font-weight:400;
+}
+
+/* =========================
+   MAP
+========================= */
+
+.footer-map{
+    width:100%;
+    height:400px;
+    overflow:hidden;
+}
+
+.footer-map iframe{
+    width:100%;
+    height:100%;
+    border:0;
+}
+
+/* =========================
+   BOTTOM BAR
+========================= */
+
+.footer-bottom{
+    width:100%;
+    background:#31d66f;
+    text-align:center;
+    padding:18px 20px;
+    margin-top:28px;
+}
+
+.footer-bottom p{
+    color:#ffffff;
+    font-size:28px;
+    font-weight:400;
+    margin-bottom:0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1600px){
+
+    .footer-links h3,
+    .footer-refund-policy h3{
+        font-size:48px;
+    }
+
+    .footer-about p,
+    .footer-refund-policy ul li,
+    .footer-links ul li a{
+        font-size:22px;
+    }
+
+}
+
+@media(max-width:1400px){
+
+    .footer-row{
+        padding:0 40px 25px;
+    }
+
+    .footer-logo img{
+        width:360px;
+    }
+
+    .footer-links h3,
+    .footer-refund-policy h3{
+        font-size:42px;
+    }
+
+}
+
+@media(max-width:1200px){
+
+    .footer-row{
+        row-gap:50px;
+    }
+
+    .footer-links h3,
+    .footer-refund-policy h3{
+        font-size:36px;
+        margin-bottom:30px;
+    }
+
+    .footer-about p,
+    .footer-refund-policy ul li,
+    .footer-links ul li a{
+        font-size:20px;
+    }
+
+}
+
+@media(max-width:991px){
+
+    .footer-dark-section{
+        padding-top:50px;
+    }
+
+    .footer-row{
+        padding:0 25px 25px;
+        row-gap:45px;
+    }
+
+    .footer-map{
+        height:350px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .footer-logo img{
+        width:300px;
+    }
+
+    .footer-about p{
+        font-size:18px;
+    }
+
+    .footer-links h3,
+    .footer-refund-policy h3{
+        font-size:30px;
+    }
+
+    .footer-links ul li a,
+    .footer-refund-policy ul li{
+        font-size:18px;
+    }
+
+    .footer-socials a{
+        font-size:42px;
+    }
+
+    .footer-bottom p{
+        font-size:22px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .footer-dark-section{
+        padding-top:45px;
+    }
+
+    .footer-row{
+        padding:0 18px 20px;
+    }
+
+    .footer-logo{
+        margin-bottom:24px;
+    }
+
+    .footer-logo img{
+        width:240px;
+    }
+
+    .footer-about p{
+        font-size:16px;
+        margin-bottom:30px;
+    }
+
+    .footer-socials{
+        gap:28px;
+    }
+
+    .footer-socials a{
+        font-size:34px;
+    }
+
+    .footer-links h3,
+    .footer-refund-policy h3{
+        font-size:26px;
+        margin-bottom:24px;
+    }
+
+    .footer-links ul li{
+        margin-bottom:18px;
+    }
+
+    .footer-links ul li a,
+    .footer-refund-policy ul li{
+        font-size:16px;
+        line-height:1.7;
+    }
+
+    .footer-map{
+        height:280px;
+    }
+
+    .footer-bottom{
+        padding:15px;
+    }
+
+    .footer-bottom p{
+        font-size:18px;
+    }
+
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid px-lg-5 px-4">
+
+        <!-- LOGO -->
+        <a class="navbar-brand" href="index.html">
+            <img src="mdsolutions.png" alt="logo">
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+
+            <ul class="navbar-nav align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" style="color:#1AAC8B;">
+                        Services
+                    </a>
+                    <ul class="dropdown-menu" style="background-color:#000; border:none;">
+                        <li><a class="dropdown-item" href="seo.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">SEO</a></li>
+                        <li><a class="dropdown-item" href="ppc.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">PPC</a></li>
+                        <li><a class="dropdown-item" href="social-media-marketing.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Social Media Marketing</a></li>
+                        <li><a class="dropdown-item" href="content-marketing.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Content Marketing</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="locations.html" data-bs-toggle="dropdown">
+                        Locations
+                    </a>
+                    <ul class="dropdown-menu" style="background-color:#000; border:none;">
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-newyork.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In New York</a></li>
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-texas.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In Texas</a></li>
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-florida.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In Florida</a></li>
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-california.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In California</a></li>
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-washington.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In Washington</a></li>
+                    </ul>
+                </li>
+
+                <!-- <li class="nav-item">
+                    <a class="nav-link" href="blogs.html">Blogs</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                </li> -->
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about-us.html">About Us</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- BUTTON -->
+        <a href="contact-us.html" class="call-btn d-none d-lg-inline-block">
+            Book A Call
+        </a>
+
+    </div>
+</nav>
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="hero-section">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container position-relative">
+
+        <div class="hero-content">
+
+            <h1 class="hero-title">
+                Refund Policy
+            </h1>
+
+            <p class="hero-text">
+                At MD Solutions, protecting your personal information is a top priority. This policy explains what we collect, why we collect it, and how we keep it secure.
+           </p>
+
+    
+        </div>
+
+    </div>
+
+</section>
+
+<section class="refund-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Refund Policy</h2>
+            <p class="section-text">At MD Solutions, we support your investment with clear, fair refund terms that protect your business and our delivery standards.</p>
+        </div>
+
+        <div class="refund-block">
+            <h3>Eligibility for Refund</h3>
+            <p>Refunds may be considered when services have not been completed or when a contract is cancelled within the agreed timeline.</p>
+        </div>
+
+        <div class="refund-block">
+            <h3>Service Delivery and Approval</h3>
+            <p>Since work begins promptly, all refund requests are reviewed based on the progress made and the scope of work delivered.</p>
+        </div>
+
+        <div class="refund-block">
+            <h3>Refund Request Process</h3>
+            <ul>
+                <li>Email <a href="mailto:info@mdservicessolutions.com">info@mdservicessolutions.com</a> with your refund request.</li>
+                <li>Include your project or invoice details and the reason for the request.</li>
+                <li>We will review and respond within 30 business days.</li>
+            </ul>
+        </div>
+
+        <div class="refund-block">
+            <h3>Exclusions</h3>
+            <p>Refunds are not available for work already completed, advertising spend paid directly to platforms, or third-party fees.</p>
+        </div>
+
+        <div class="refund-block">
+            <h3>Timeline</h3>
+            <p>Approved refunds are processed within 30 business days, depending on your payment provider.</p>
+        </div>
+
+        <div class="refund-block">
+            <h3>Contact Us</h3>
+            <p>Questions about refunds? Email <a href="mailto:info@mdservicessolutions.com">info@mdservicessolutions.com</a>.</p>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- =========================
+     FOOTER SECTION
+========================= -->
+
+<footer class="footer-dark-section">
+
+    <!-- BACKGROUND SHAPE -->
+    <div class="footer-shape">
+        <img src="https://i.imgur.com/2wYQZ6v.png" alt="">
+    </div>
+
+    <div class="container-fluid">
+
+        <div class="row footer-row">
+
+            <!-- FOOTER ABOUT -->
+            <div class="col-xl-4 col-lg-4 col-md-6">
+
+                <div class="footer-about">
+
+                    <!-- LOGO -->
+                    <a href="index.html" class="footer-logo">
+                        <img src="mdsolutions.png" alt="">
+                    </a>
+
+                    <!-- TEXT -->
+                    <p>
+                        Summarize your business so the
+                        visitor can learn about your offerings
+                        from any page on your website.
+                    </p>
+
+                    <!-- SOCIAL -->
+                    <!-- <div class="footer-socials">
+
+                        <a href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+
+                    </div> -->
+
+                </div>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="col-xl-2 col-lg-3 col-md-6">
+
+                <div class="footer-links">
+
+                    <h3>
+                        Quick Links
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html" class="active">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Services
+                                <span><i class="fas fa-chevron-down"></i></span>
+                            </a>
+                            <ul class="footer-submenu">
+                                <li><a href="seo.html">SEO</a></li>
+                                <li><a href="ppc.html">PPC</a></li>
+                                <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                                <li><a href="content-marketing.html">Content Marketing</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="locations.html">
+                                Locations
+                                <span><i class="fas fa-chevron-down"></i></span>
+                            </a>
+                            <ul class="footer-submenu">
+                                <li><a href="digital-marketing-agency-in-newyork.html">Digital Marketing Agency In New York</a></li>
+                                <li><a href="digital-marketing-agency-in-texas.html">Digital Marketing Agency In Texas</a></li>
+                                <li><a href="digital-marketing-agency-in-florida.html">Digital Marketing Agency In Florida</a></li>
+                                <li><a href="digital-marketing-agency-in-california.html">Digital Marketing Agency In California</a></li>
+                                <li><a href="digital-marketing-agency-in-washington.html">Digital Marketing Agency In Washington</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- <li>
+                            <a href="blogs.html">
+                                Blogs
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="portfolio.html">
+                                Portfolio
+                            </a>
+                        </li> -->
+
+                        <li>
+                            <a href="about-us.html">
+                                About Us
+                            </a>
+                        </li>
+                          <li>
+        <a href="privacy-policy.html">
+                                    Privacy Policy
+                                </a>
+                            </li>
+                            <li>
+                                <a href="refund-policy.html">
+                                    Refund Policy
+                                </a>
+                            </li>
+                            <li>
+                                <a href="term-and-conditions.html">
+                                    Terms and Conditions
+                                </a>
+                            </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- refund-policy -->
+            <div class="col-xl-3 col-lg-5 col-md-6">
+
+                <div class="footer-refund-policy">
+
+                    <h3>
+                        Get In Touch
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            Email: info@mdservicessolutions.com
+                        </li>
+
+                        <li>
+                            Phone: +17123562142
+                        </li>
+
+                        <li>
+                            Location: 8646 18th Ave #3 Brooklyn NY 11214
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- MAP -->
+            <div class="col-xl-3 col-lg-12 col-md-6">
+
+                <div class="footer-map">
+
+                 <iframe
+    src="https://maps.google.com/maps?q=18904%20Longhouge%20PL%20Leesburg,%20VA%2020176&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    allowfullscreen=""
+    loading="lazy">
+</iframe>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+
+        <p>
+            © All Rights Reserved. | Designed by <a href="https://zulqarnainabbass.com" target="_blank">ZA Digital Agency</a>
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+const footerDropdownLinks = document.querySelectorAll('.footer-links > ul > li > a');
+footerDropdownLinks.forEach(link => {
+    const submenu = link.nextElementSibling;
+    if (submenu?.classList.contains('footer-submenu')) {
+        link.addEventListener('click', event => {
+            event.preventDefault();
+            const parentLi = link.parentElement;
+            const isOpen = parentLi.classList.contains('open');
+
+            document.querySelectorAll('.footer-links li.open').forEach(item => {
+                if (item !== parentLi) item.classList.remove('open');
+            });
+
+            parentLi.classList.toggle('open', !isOpen);
+        });
+    }
+});
+</script>
+
+</body>
+</html>

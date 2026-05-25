@@ -1,0 +1,4681 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MD Solutions</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="shortcut icon" href="mdsolutions_favicon.png" type="image/x-icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* =========================
+   NAVBAR
+========================= */
+
+        .navbar {
+            background: #fff;
+            padding: 22px 0;
+            box-shadow: none;
+            z-index: 999;
+        }
+
+        .navbar-brand img {
+            width: 200px;
+        }
+
+        .navbar-nav {
+            gap: 18px;
+        }
+
+        .nav-link {
+            color: #19b79b !important;
+            font-size: 18px;
+            font-weight: 400;
+            transition: .3s;
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: #15a88e !important;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #19b79b;
+        }
+
+        .dropdown-toggle::after {
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+
+        .call-btn {
+            background: #18b79b;
+            color: #fff;
+            padding: 16px 48px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            transition: .3s;
+            display: inline-block;
+        }
+
+        .call-btn:hover {
+            background: #119b83;
+            color: #fff;
+        }
+
+        /* =========================
+   HERO SECTION
+========================= */
+
+        .hero-section {
+            position: relative;
+            width: 100%;
+            min-height: 780px;
+            background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop') center center/cover no-repeat;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.58);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1100px;
+            padding-top: 30px;
+        }
+
+        .hero-title {
+            color: #fff;
+            font-size: 88px;
+            line-height: 1.08;
+            font-weight: 700;
+            margin-bottom: 28px;
+        }
+
+        .hero-text {
+            color: #fff;
+            font-size: 24px;
+            line-height: 1.7;
+            max-width: 1250px;
+            margin-bottom: 45px;
+            font-weight: 400;
+        }
+
+        .hero-btn {
+            background: #18b79b;
+            color: #fff;
+            border: none;
+            padding: 20px 55px;
+            border-radius: 60px;
+            font-size: 22px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        .hero-btn:hover {
+            background: #119b83;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1400px) {
+
+            .hero-title {
+                font-size: 74px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .navbar-brand img {
+                width: 200px;
+            }
+
+            .hero-title {
+                font-size: 62px;
+            }
+
+            .hero-text {
+                font-size: 21px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .navbar {
+                padding: 18px 0;
+            }
+
+            .navbar-collapse {
+                margin-top: 20px;
+            }
+
+            .navbar-nav {
+                gap: 10px;
+            }
+
+            .call-btn {
+                margin-top: 15px;
+                width: 100%;
+                text-align: center;
+            }
+
+            .hero-section {
+                min-height: 700px;
+                text-align: center;
+            }
+
+            .hero-content {
+                margin: auto;
+            }
+
+            .hero-title {
+                font-size: 52px;
+            }
+
+            .hero-text {
+                font-size: 20px;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .hero-section {
+                min-height: 650px;
+            }
+
+            .hero-title {
+                font-size: 42px;
+            }
+
+            .hero-text {
+                font-size: 18px;
+                line-height: 1.6;
+            }
+
+            .hero-btn {
+                width: 100%;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .navbar-brand img {
+                width: 120px;
+            }
+
+            .hero-title {
+                font-size: 34px;
+                line-height: 1.2;
+            }
+
+            .hero-text {
+                font-size: 16px;
+            }
+
+            .hero-section {
+                padding: 80px 0;
+                min-height: auto;
+            }
+
+        }
+
+        /* =========================
+   ABOUT SECTION
+========================= */
+
+        .about-section {
+            padding: 22px 70px 0;
+            background: #ffffff;
+            overflow: hidden;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 100%;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 790px;
+            object-fit: cover;
+            border-radius: 22px;
+            display: block;
+        }
+
+        .about-content {
+            padding-top: 0;
+        }
+
+        .about-content h2 {
+            font-size: 64px;
+            line-height: 1.05;
+            font-weight: 700;
+            color: #16b394;
+            margin-bottom: 28px;
+            letter-spacing: -1px;
+        }
+
+        .content-border {
+            border-left: 5px solid #16b394;
+            padding-left: 22px;
+            border-radius: 3px;
+        }
+
+        .content-border p {
+            font-size: 20px;
+            line-height: 1.9;
+            color: #000;
+            font-weight: 400;
+            margin-bottom: 28px;
+        }
+
+        .content-border strong {
+            font-weight: 700;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1400px) {
+
+            .about-content h2 {
+                font-size: 56px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .about-section {
+                padding: 40px 40px;
+            }
+
+            .about-content h2 {
+                font-size: 48px;
+            }
+
+            .content-border p {
+                font-size: 18px;
+                line-height: 1.8;
+            }
+
+            .about-image img {
+                height: 720px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .about-section {
+                padding: 60px 25px;
+            }
+
+            .about-image {
+                margin-bottom: 45px;
+            }
+
+            .about-image img {
+                height: auto;
+            }
+
+            .about-content h2 {
+                font-size: 42px;
+                line-height: 1.15;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .about-content h2 {
+                font-size: 34px;
+            }
+
+            .content-border {
+                padding-left: 18px;
+            }
+
+            .content-border p {
+                font-size: 17px;
+                line-height: 1.8;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .about-section {
+                padding: 50px 18px;
+            }
+
+            .about-image img {
+                border-radius: 16px;
+            }
+
+            .about-content h2 {
+                font-size: 30px;
+            }
+
+            .content-border {
+                border-left: 4px solid #16b394;
+                padding-left: 14px;
+            }
+
+            .content-border p {
+                font-size: 16px;
+                margin-bottom: 22px;
+            }
+
+        }
+
+
+        /* =========================
+   ABOUT DARK SECTION
+========================= */
+
+        .about-dark-section {
+            position: relative;
+            width: 100%;
+            min-height: 805px;
+            background: #031100;
+            overflow: hidden;
+            padding: 0 0 0 0;
+        }
+
+        /* =========================
+   LEFT SHAPE
+========================= */
+
+        .floating-shape {
+            position: absolute;
+            left: 20px;
+            top: 210px;
+            z-index: 2;
+        }
+
+        .floating-shape img {
+            width: 320px;
+            opacity: 0.95;
+            filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.5));
+        }
+
+        /* =========================
+   CONTENT
+========================= */
+
+        .about-dark-content {
+            padding-left: 380px;
+            padding-top: 85px;
+            padding-right: 40px;
+            position: relative;
+            z-index: 5;
+        }
+
+        .about-dark-content h2 {
+            font-size: 58px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 28px;
+            line-height: 1.1;
+        }
+
+        .dark-content-box {
+            background: #000000;
+            border-left: 5px solid #1ec6aa;
+            border-radius: 18px;
+            padding: 26px 28px;
+            max-width: 690px;
+        }
+
+        .dark-content-box p {
+            color: #ffffff;
+            font-size: 20px;
+            line-height: 1.75;
+            font-weight: 400;
+            margin-bottom: 28px;
+        }
+
+        .dark-content-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .dark-content-box strong {
+            font-weight: 700;
+        }
+
+        .dark-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 28px;
+            background: #1fc6ab;
+            color: #ffffff;
+            text-decoration: none;
+            width: 140px;
+            height: 54px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .dark-btn:hover {
+            background: #14af95;
+            color: #ffffff;
+        }
+
+        /* =========================
+   RIGHT IMAGE
+========================= */
+
+        .right-image {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .right-image img {
+            width: 100%;
+            max-width: 545px;
+            height: 805px;
+            object-fit: cover;
+            border-bottom-left-radius: 24px;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1600px) {
+
+            .about-dark-content {
+                padding-left: 330px;
+            }
+
+        }
+
+        @media(max-width:1400px) {
+
+            .about-dark-content {
+                padding-left: 300px;
+            }
+
+            .about-dark-content h2 {
+                font-size: 50px;
+            }
+
+            .dark-content-box p {
+                font-size: 18px;
+            }
+
+            .floating-shape img {
+                width: 270px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .about-dark-content {
+                padding-left: 240px;
+                padding-top: 70px;
+            }
+
+            .about-dark-content h2 {
+                font-size: 44px;
+            }
+
+            .floating-shape img {
+                width: 220px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .about-dark-section {
+                padding: 60px 0;
+            }
+
+            .floating-shape {
+                display: none;
+            }
+
+            .about-dark-content {
+                padding: 0 25px 50px;
+            }
+
+            .about-dark-content h2 {
+                font-size: 42px;
+            }
+
+            .dark-content-box {
+                max-width: 100%;
+            }
+
+            .right-image {
+                justify-content: center;
+            }
+
+            .right-image img {
+                max-width: 100%;
+                height: auto;
+                border-radius: 22px;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .about-dark-content h2 {
+                font-size: 34px;
+            }
+
+            .dark-content-box {
+                padding: 22px 20px;
+            }
+
+            .dark-content-box p {
+                font-size: 17px;
+                line-height: 1.7;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .about-dark-content {
+                padding: 0 18px 40px;
+            }
+
+            .about-dark-content h2 {
+                font-size: 30px;
+            }
+
+            .dark-content-box {
+                border-left: 4px solid #1ec6aa;
+                border-radius: 16px;
+                padding: 20px 18px;
+            }
+
+            .dark-content-box p {
+                font-size: 16px;
+                margin-bottom: 20px;
+            }
+
+            .dark-btn {
+                width: 130px;
+                height: 50px;
+                font-size: 16px;
+            }
+
+        }
+
+        /* =========================
+   CORE VALUES SECTION
+========================= */
+
+        .core-values-section {
+            padding: 60px 0 80px;
+            background: #ffffff;
+            overflow: hidden;
+        }
+
+        .values-heading {
+            margin-bottom: 48px;
+        }
+
+        .values-heading h2 {
+            font-size: 58px;
+            font-weight: 700;
+            color: #17b193;
+            line-height: 1.1;
+            margin-bottom: 18px;
+        }
+
+        .values-heading p {
+            max-width: 980px;
+            font-size: 20px;
+            line-height: 1.8;
+            color: #111111;
+            font-weight: 400;
+        }
+
+        /* =========================
+   VALUE CARD
+========================= */
+
+        .value-card {
+            position: relative;
+            width: 100%;
+            height: 295px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .value-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.4s ease;
+        }
+
+        .value-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.70);
+        }
+
+        .value-content {
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 26px;
+            padding: 40px 34px;
+        }
+
+        .value-icon {
+            min-width: 78px;
+            width: 78px;
+            height: 78px;
+            border: 2px solid #8af0dc;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8af0dc;
+            font-size: 34px;
+            backdrop-filter: blur(3px);
+        }
+
+        .value-content h3 {
+            color: #ffffff;
+            font-size: 34px;
+            line-height: 1.2;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .value-content p {
+            color: #ffffff;
+            font-size: 19px;
+            line-height: 1.7;
+            font-weight: 400;
+            margin-bottom: 0;
+        }
+
+        /* =========================
+   HOVER
+========================= */
+
+        .value-card:hover img {
+            transform: scale(1.08);
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1400px) {
+
+            .values-heading h2 {
+                font-size: 50px;
+            }
+
+            .value-content h3 {
+                font-size: 30px;
+            }
+
+            .value-content p {
+                font-size: 17px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .value-card {
+                height: 320px;
+            }
+
+            .value-content {
+                padding: 30px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .core-values-section {
+                padding: 60px 0;
+            }
+
+            .values-heading {
+                text-align: center;
+            }
+
+            .values-heading h2 {
+                font-size: 42px;
+            }
+
+            .values-heading p {
+                font-size: 18px;
+                margin: auto;
+            }
+
+            .value-card {
+                height: auto;
+                min-height: 340px;
+            }
+
+            .value-content {
+                flex-direction: column;
+                text-align: center;
+                justify-content: center;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .values-heading h2 {
+                font-size: 34px;
+            }
+
+            .value-content {
+                padding: 26px 22px;
+            }
+
+            .value-content h3 {
+                font-size: 26px;
+            }
+
+            .value-content p {
+                font-size: 16px;
+                line-height: 1.7;
+            }
+
+            .value-icon {
+                width: 70px;
+                height: 70px;
+                min-width: 70px;
+                font-size: 28px;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .core-values-section {
+                padding: 50px 15px;
+            }
+
+            .values-heading h2 {
+                font-size: 30px;
+            }
+
+            .values-heading p {
+                font-size: 16px;
+            }
+
+            .value-card {
+                min-height: 380px;
+                border-radius: 14px;
+            }
+
+        }
+
+        /* =========================
+   WHY CHOOSE SECTION
+========================= */
+
+        .why-choose-section {
+            position: relative;
+            width: 100%;
+            background: #ffffff;
+            overflow: hidden;
+            padding: 50px 48px 90px;
+        }
+
+        /* =========================
+   BACKGROUND SHAPE
+========================= */
+
+        .shape-bg {
+            position: absolute;
+            right: 60px;
+            top: 40px;
+            opacity: 0.07;
+            z-index: 1;
+        }
+
+        .shape-bg img {
+            width: 520px;
+            transform: rotate(10deg);
+        }
+
+        /* =========================
+   CONTENT
+========================= */
+
+        .why-content {
+            position: relative;
+            z-index: 3;
+            max-width: 1680px;
+        }
+
+        .why-content h2 {
+            font-size: 84px;
+            line-height: 1.05;
+            font-weight: 700;
+            color: #1db192;
+            margin-bottom: 55px;
+            letter-spacing: -2px;
+        }
+
+        .why-content p {
+            max-width: 1660px;
+            font-size: 34px;
+            line-height: 1.72;
+            color: #000000;
+            font-weight: 400;
+            margin-bottom: 72px;
+        }
+
+        .why-content p strong {
+            font-weight: 700;
+        }
+
+        /* =========================
+   BUTTON
+========================= */
+
+        .why-btn {
+            width: 212px;
+            height: 76px;
+            border-radius: 60px;
+            background: #20b193;
+            color: #ffffff;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .why-btn:hover {
+            background: #16967c;
+            color: #ffffff;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1600px) {
+
+            .why-content h2 {
+                font-size: 72px;
+            }
+
+            .why-content p {
+                font-size: 30px;
+            }
+
+            .shape-bg img {
+                width: 450px;
+            }
+
+        }
+
+        @media(max-width:1400px) {
+
+            .why-content h2 {
+                font-size: 62px;
+            }
+
+            .why-content p {
+                font-size: 26px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .why-choose-section {
+                padding: 50px 35px 80px;
+            }
+
+            .why-content h2 {
+                font-size: 54px;
+                margin-bottom: 40px;
+            }
+
+            .why-content p {
+                font-size: 22px;
+                line-height: 1.7;
+                margin-bottom: 55px;
+            }
+
+            .shape-bg img {
+                width: 360px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .why-choose-section {
+                padding: 60px 25px;
+            }
+
+            .shape-bg {
+                opacity: 0.04;
+                right: -30px;
+                top: 100px;
+            }
+
+            .shape-bg img {
+                width: 300px;
+            }
+
+            .why-content h2 {
+                font-size: 46px;
+                line-height: 1.15;
+                margin-bottom: 32px;
+            }
+
+            .why-content p {
+                font-size: 20px;
+                line-height: 1.8;
+                margin-bottom: 45px;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .why-content h2 {
+                font-size: 38px;
+            }
+
+            .why-content p {
+                font-size: 18px;
+            }
+
+            .why-btn {
+                width: 190px;
+                height: 68px;
+                font-size: 22px;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .why-choose-section {
+                padding: 50px 18px;
+            }
+
+            .shape-bg {
+                right: -70px;
+                top: 160px;
+            }
+
+            .shape-bg img {
+                width: 240px;
+            }
+
+            .why-content h2 {
+                font-size: 32px;
+                margin-bottom: 28px;
+                letter-spacing: -1px;
+            }
+
+            .why-content p {
+                font-size: 16px;
+                line-height: 1.9;
+                margin-bottom: 40px;
+            }
+
+            .why-btn {
+                width: 170px;
+                height: 60px;
+                font-size: 20px;
+            }
+
+        }
+
+
+        /* =========================
+   SERVICES GROWTH SECTION
+========================= */
+
+        .services-growth-section {
+            width: 100%;
+            background: #071400;
+            padding: 0 0 70px;
+            overflow: hidden;
+        }
+
+        /* =========================
+   HEADING
+========================= */
+
+        .services-heading {
+            margin-bottom: 38px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 12px;
+        }
+
+        .services-heading h2 {
+            color: #ffffff;
+            font-size: 72px;
+            font-weight: 700;
+            line-height: 1.08;
+            margin-bottom: 0;
+            letter-spacing: -1px;
+        }
+
+        /* =========================
+   SERVICE CARD
+========================= */
+
+        .service-growth-card {
+            position: relative;
+            width: 100%;
+            height: 320px;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .service-growth-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s ease;
+        }
+
+        .service-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.72);
+        }
+
+        .service-content {
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            padding: 34px 32px;
+        }
+
+        /* =========================
+   ICON
+========================= */
+
+        .service-icon {
+            min-width: 88px;
+            width: 88px;
+            height: 88px;
+            border: 2px solid #8ef2dd;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8ef2dd;
+            font-size: 38px;
+            backdrop-filter: blur(3px);
+        }
+
+        /* =========================
+   TEXT
+========================= */
+
+        .service-text h3 {
+            color: #ffffff;
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 16px;
+        }
+
+        .service-text p {
+            color: #ffffff;
+            font-size: 19px;
+            line-height: 1.65;
+            font-weight: 400;
+            margin-bottom: 0;
+        }
+
+        /* =========================
+   HOVER
+========================= */
+
+        .service-growth-card:hover img {
+            transform: scale(1.08);
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1400px) {
+
+            .services-heading h2 {
+                font-size: 60px;
+            }
+
+            .service-text p {
+                font-size: 17px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .services-heading h2 {
+                font-size: 52px;
+            }
+
+            .service-growth-card {
+                height: 350px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .services-growth-section {
+                padding: 0 0 60px;
+            }
+
+            .services-heading {
+                text-align: center;
+            }
+
+            .services-heading h2 {
+                font-size: 44px;
+            }
+
+            .service-growth-card {
+                height: auto;
+                min-height: 370px;
+            }
+
+            .service-content {
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .services-heading h2 {
+                font-size: 36px;
+            }
+
+            .service-content {
+                padding: 28px 24px;
+            }
+
+            .service-icon {
+                width: 76px;
+                height: 76px;
+                min-width: 76px;
+                font-size: 32px;
+            }
+
+            .service-text h3 {
+                font-size: 22px;
+            }
+
+            .service-text p {
+                font-size: 16px;
+                line-height: 1.7;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .services-growth-section {
+                padding: 0 15px 50px;
+            }
+
+            .services-heading {
+                margin-bottom: 28px;
+            }
+
+            .services-heading h2 {
+                font-size: 30px;
+                line-height: 1.2;
+            }
+
+            .service-growth-card {
+                min-height: 420px;
+                border-radius: 14px;
+            }
+
+            .service-content {
+                padding: 24px 20px;
+            }
+
+        }
+
+        /* =========================
+   TESTIMONIAL GALLERY SECTION
+========================= */
+
+        .testimonial-gallery-section {
+            width: 100%;
+            background: #ffffff;
+            padding: 48px 0 72px;
+            overflow: hidden;
+        }
+
+        /* =========================
+   HEADING
+========================= */
+
+        .gallery-heading {
+            text-align: center;
+            margin-bottom: 52px;
+        }
+
+        .gallery-heading h2 {
+            color: #1db092;
+            font-size: 72px;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 0;
+            letter-spacing: -1px;
+        }
+
+        /* =========================
+   GALLERY WRAPPER
+========================= */
+
+        .gallery-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* =========================
+   CARD
+========================= */
+
+        .gallery-card {
+            width: 245px;
+            height: 300px;
+            border-radius: 12px;
+            overflow: hidden;
+            position: relative;
+            flex-shrink: 0;
+            transition: 0.4s ease;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: 0.5s ease;
+        }
+
+        /* =========================
+   HOVER EFFECT
+========================= */
+
+        .gallery-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.08);
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1400px) {
+
+            .gallery-heading h2 {
+                font-size: 62px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .gallery-wrapper {
+                gap: 28px;
+            }
+
+            .gallery-card {
+                width: 220px;
+                height: 280px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .testimonial-gallery-section {
+                padding: 50px 0 60px;
+            }
+
+            .gallery-heading {
+                margin-bottom: 40px;
+            }
+
+            .gallery-heading h2 {
+                font-size: 48px;
+            }
+
+            .gallery-wrapper {
+                gap: 24px;
+            }
+
+            .gallery-card {
+                width: 46%;
+                height: 320px;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .gallery-heading h2 {
+                font-size: 38px;
+            }
+
+            .gallery-card {
+                width: 100%;
+                max-width: 360px;
+                height: 340px;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .testimonial-gallery-section {
+                padding: 45px 15px 55px;
+            }
+
+            .gallery-heading {
+                margin-bottom: 32px;
+            }
+
+            .gallery-heading h2 {
+                font-size: 30px;
+            }
+
+            .gallery-wrapper {
+                gap: 18px;
+            }
+
+            .gallery-card {
+                max-width: 100%;
+                height: 300px;
+                border-radius: 14px;
+            }
+
+        }
+
+
+
+
+        /* =========================
+   BRANDS SLIDER SECTION
+========================= */
+
+        .brands-slider-section {
+            width: 100%;
+            background: #071300;
+            padding: 70px 0 55px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* =========================
+   HEADING
+========================= */
+
+        .brands-heading {
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 18px;
+            margin-bottom: 60px;
+        }
+
+        .brands-heading h2 {
+            color: #ffffff;
+            font-size: 66px;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 0;
+            letter-spacing: -1px;
+        }
+
+        /* =========================
+   SLIDER WRAPPER
+========================= */
+
+        .brands-slider-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        /* =========================
+   ARROWS
+========================= */
+
+        .brand-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            border: none;
+            background: transparent;
+            color: #ffffff;
+            font-size: 50px;
+            font-weight: 300;
+            z-index: 5;
+            transition: 0.3s ease;
+            opacity: 0.85;
+        }
+
+        .brand-arrow:hover {
+            opacity: 1;
+        }
+
+        .left-arrow {
+            left: -10px;
+        }
+
+        .right-arrow {
+            right: -10px;
+        }
+
+        /* =========================
+   BRANDS
+========================= */
+
+        .brands-slider {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            padding: 0 70px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        .brands-slider::-webkit-scrollbar {
+            display: none;
+        }
+
+        .brand-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 140px;
+            flex: 0 0 auto;
+            min-width: 180px;
+        }
+
+        .brand-item img {
+            max-width: 100%;
+            max-height: 120px;
+            object-fit: contain;
+            filter: brightness(0) invert(1);
+            opacity: 0.92;
+            transition: 0.4s ease;
+        }
+
+        .brand-item:hover img {
+            opacity: 1;
+            transform: scale(1.06);
+        }
+
+        /* =========================
+   DOTS
+========================= */
+
+        .brands-dots {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 14px;
+            margin-top: 55px;
+        }
+
+        .brands-dots span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #ffffff;
+            opacity: 0.8;
+        }
+
+        .brands-dots span.active {
+            background: #22b394;
+            opacity: 1;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1400px) {
+
+            .brands-heading h2 {
+                font-size: 56px;
+            }
+
+            .brands-slider {
+                gap: 35px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .brands-heading h2 {
+                font-size: 48px;
+            }
+
+            .brands-slider {
+                padding: 0 55px;
+            }
+
+            .brand-item img {
+                max-height: 95px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .brands-slider-section {
+                padding: 60px 0 50px;
+            }
+
+            .brands-heading {
+                margin-bottom: 45px;
+            }
+
+            .brands-heading h2 {
+                font-size: 40px;
+            }
+
+            .brands-slider {
+                flex-wrap: nowrap;
+                justify-content: flex-start;
+                gap: 30px;
+                padding: 0 45px;
+            }
+
+            .brand-item {
+                flex: 0 0 auto;
+                min-width: 160px;
+            }
+
+            .brand-arrow {
+                display: block;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .brands-heading h2 {
+                font-size: 34px;
+            }
+
+            .brands-slider {
+                gap: 25px;
+                padding: 0 35px;
+            }
+
+            .brand-item {
+                flex: 0 0 auto;
+                min-width: 140px;
+            }
+
+            .brand-item img {
+                max-height: 80px;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .brands-slider-section {
+                padding: 50px 15px 45px;
+            }
+
+            .brands-heading {
+                margin-bottom: 35px;
+                padding-bottom: 15px;
+            }
+
+            .brands-heading h2 {
+                font-size: 28px;
+                line-height: 1.3;
+            }
+
+            .brands-slider {
+                padding: 0 18px;
+                gap: 18px;
+            }
+
+            .brand-item {
+                flex: 0 0 auto;
+                min-width: 120px;
+            }
+
+            .brand-item img {
+                max-height: 65px;
+            }
+
+            .brands-dots {
+                margin-top: 40px;
+            }
+
+        }
+
+
+        /* =========================
+   TESTIMONIAL SECTION
+========================= */
+
+        .strategy-results-section {
+            width: 100%;
+            background: #ffffff;
+            padding: 68px 40px 80px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* =========================
+   HEADING
+========================= */
+
+        .strategy-heading {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .strategy-heading h2 {
+            color: #18b092;
+            font-size: 66px;
+            line-height: 1.1;
+            font-weight: 700;
+            margin-bottom: 0;
+            letter-spacing: -1px;
+        }
+
+        /* =========================
+   TESTIMONIAL WRAPPER
+========================= */
+
+        .testimonial-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* =========================
+   ARROWS
+========================= */
+
+        .testimonial-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: transparent;
+            color: #8ce7c8;
+            font-size: 58px;
+            font-weight: 300;
+            transition: 0.3s ease;
+            z-index: 5;
+            line-height: 1;
+        }
+
+        .testimonial-arrow:hover {
+            color: #1db192;
+        }
+
+        .left-arrow {
+            left: 0;
+        }
+
+        .right-arrow {
+            right: 0;
+        }
+
+        /* =========================
+   CONTENT
+========================= */
+
+        .testimonial-content {
+            text-align: center;
+            max-width: 1180px;
+            margin: auto;
+            padding: 0 80px;
+        }
+
+        .testimonial-text {
+            color: #7a7a7a;
+            font-size: 27px;
+            line-height: 1.75;
+            font-style: italic;
+            font-weight: 400;
+            margin-bottom: 38px;
+        }
+
+        .testimonial-content h4 {
+            color: #18b092;
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .testimonial-content span {
+            display: block;
+            color: #222222;
+            font-size: 23px;
+            line-height: 1.5;
+            font-weight: 400;
+        }
+
+        /* =========================
+   DOT
+========================= */
+
+        .testimonial-dots {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 72px;
+        }
+
+        .testimonial-dots span {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #8ce7c8;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1400px) {
+
+            .strategy-heading h2 {
+                font-size: 58px;
+            }
+
+            .testimonial-text {
+                font-size: 24px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .strategy-results-section {
+                padding: 60px 35px 70px;
+            }
+
+            .strategy-heading h2 {
+                font-size: 50px;
+            }
+
+            .testimonial-content span {
+                font-size: 21px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .strategy-results-section {
+                padding: 55px 25px 65px;
+            }
+
+            .strategy-heading {
+                margin-bottom: 45px;
+            }
+
+            .strategy-heading h2 {
+                font-size: 42px;
+                line-height: 1.2;
+            }
+
+            .testimonial-content {
+                padding: 0 55px;
+            }
+
+            .testimonial-text {
+                font-size: 20px;
+                line-height: 1.8;
+                margin-bottom: 28px;
+            }
+
+            .testimonial-content h4 {
+                font-size: 22px;
+            }
+
+            .testimonial-content span {
+                font-size: 19px;
+            }
+
+            .testimonial-arrow {
+                font-size: 46px;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .strategy-heading h2 {
+                font-size: 34px;
+            }
+
+            .testimonial-content {
+                padding: 0 35px;
+            }
+
+            .testimonial-text {
+                font-size: 18px;
+            }
+
+            .testimonial-content span {
+                font-size: 17px;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .strategy-results-section {
+                padding: 50px 18px 55px;
+            }
+
+            .strategy-heading {
+                margin-bottom: 38px;
+            }
+
+            .strategy-heading h2 {
+                font-size: 28px;
+            }
+
+            .testimonial-content {
+                padding: 0 20px;
+            }
+
+            .testimonial-text {
+                font-size: 16px;
+                line-height: 1.8;
+                margin-bottom: 24px;
+            }
+
+            .testimonial-content h4 {
+                font-size: 20px;
+            }
+
+            .testimonial-content span {
+                font-size: 15px;
+            }
+
+            .testimonial-arrow {
+                display: none;
+            }
+
+            .testimonial-dots {
+                margin-top: 45px;
+            }
+
+        }
+
+        /* =========================
+   DIGITAL AGENCY SECTION
+========================= */
+
+        .digital-agency-section {
+            width: 100%;
+            background: #071300;
+            overflow: hidden;
+        }
+
+        /* =========================
+   LEFT CONTENT
+========================= */
+
+        .agency-content {
+            padding: 38px 70px 34px 180px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        /* =========================
+   HEADING
+========================= */
+
+        .agency-content h2 {
+            color: #ffffff;
+            font-size: 66px;
+            line-height: 1.08;
+            font-weight: 700;
+            margin-bottom: 42px;
+            letter-spacing: -1px;
+        }
+
+        /* =========================
+   LIST
+========================= */
+
+        .agency-list {
+            list-style: disc;
+            padding-left: 40px;
+            margin-bottom: 65px;
+        }
+
+        .agency-list li {
+            color: #ffffff;
+            font-size: 25px;
+            line-height: 1.45;
+            font-weight: 400;
+            margin-bottom: 28px;
+        }
+
+        .agency-list li strong {
+            font-weight: 700;
+        }
+
+        /* =========================
+   BUTTON
+========================= */
+
+        .agency-btn {
+            width: 170px;
+            height: 70px;
+            border-radius: 60px;
+            background: #1fb192;
+            color: #ffffff;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .agency-btn:hover {
+            background: #14977d;
+            color: #ffffff;
+        }
+
+        /* =========================
+   RIGHT IMAGE
+========================= */
+
+        .agency-image {
+            width: 100%;
+            height: 100%;
+        }
+
+        .agency-image img {
+            width: 100%;
+            height: 100%;
+            min-height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1600px) {
+
+            .agency-content {
+                padding-left: 120px;
+            }
+
+            .agency-content h2 {
+                font-size: 58px;
+            }
+
+            .agency-list li {
+                font-size: 22px;
+            }
+
+        }
+
+        @media(max-width:1400px) {
+
+            .agency-content {
+                padding: 40px 55px 35px 90px;
+            }
+
+            .agency-content h2 {
+                font-size: 52px;
+            }
+
+            .agency-list li {
+                font-size: 20px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .agency-content {
+                padding: 40px 45px;
+            }
+
+            .agency-content h2 {
+                font-size: 46px;
+            }
+
+            .agency-list {
+                margin-bottom: 50px;
+            }
+
+            .agency-list li {
+                font-size: 18px;
+                margin-bottom: 22px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .digital-agency-section {
+                padding: 0 0 60px;
+            }
+
+            .agency-content {
+                padding: 50px 30px;
+            }
+
+            .agency-content h2 {
+                font-size: 42px;
+                margin-bottom: 35px;
+            }
+
+            .agency-list {
+                margin-bottom: 45px;
+            }
+
+            .agency-image {
+                height: 650px;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .agency-content h2 {
+                font-size: 36px;
+                line-height: 1.15;
+            }
+
+            .agency-list {
+                padding-left: 28px;
+            }
+
+            .agency-list li {
+                font-size: 17px;
+                line-height: 1.6;
+                margin-bottom: 18px;
+            }
+
+            .agency-btn {
+                width: 160px;
+                height: 62px;
+                font-size: 20px;
+            }
+
+            .agency-image {
+                height: 520px;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .agency-content {
+                padding: 45px 18px;
+            }
+
+            .agency-content h2 {
+                font-size: 30px;
+                margin-bottom: 28px;
+            }
+
+            .agency-list {
+                padding-left: 22px;
+                margin-bottom: 38px;
+            }
+
+            .agency-list li {
+                font-size: 16px;
+                margin-bottom: 16px;
+            }
+
+            .agency-btn {
+                width: 145px;
+                height: 56px;
+                font-size: 18px;
+            }
+
+            .agency-image {
+                height: 420px;
+            }
+
+        }
+
+        /* =========================
+   DIGITAL GROWTH APPROACH SECTION
+========================= */
+
+        .digital-growth-approach-section {
+            width: 100%;
+            background: #ffffff;
+            padding: 70px 95px 65px;
+            overflow: hidden;
+        }
+
+        /* =========================
+   CONTENT
+========================= */
+
+        .growth-approach-content {
+            max-width: 1600px;
+        }
+
+        /* =========================
+   HEADING
+========================= */
+
+        .growth-approach-content h2 {
+            color: #1ab193;
+            font-size: 68px;
+            line-height: 1.12;
+            font-weight: 700;
+            margin-bottom: 42px;
+            letter-spacing: -1px;
+        }
+
+        /* =========================
+   DESCRIPTION
+========================= */
+
+        .growth-approach-content p {
+            color: #000000;
+            font-size: 25px;
+            line-height: 1.85;
+            font-weight: 400;
+            margin-bottom: 0;
+            max-width: 1600px;
+        }
+
+        .growth-approach-content p strong {
+            font-weight: 700;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1600px) {
+
+            .growth-approach-content h2 {
+                font-size: 60px;
+            }
+
+            .growth-approach-content p {
+                font-size: 22px;
+            }
+
+        }
+
+        @media(max-width:1400px) {
+
+            .digital-growth-approach-section {
+                padding: 65px 70px 60px;
+            }
+
+            .growth-approach-content h2 {
+                font-size: 54px;
+                margin-bottom: 34px;
+            }
+
+            .growth-approach-content p {
+                font-size: 21px;
+                line-height: 1.8;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .digital-growth-approach-section {
+                padding: 60px 45px 55px;
+            }
+
+            .growth-approach-content h2 {
+                font-size: 46px;
+            }
+
+            .growth-approach-content p {
+                font-size: 19px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .digital-growth-approach-section {
+                padding: 55px 30px 50px;
+            }
+
+            .growth-approach-content h2 {
+                font-size: 40px;
+                line-height: 1.2;
+                margin-bottom: 28px;
+            }
+
+            .growth-approach-content p {
+                font-size: 18px;
+                line-height: 1.8;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .growth-approach-content h2 {
+                font-size: 34px;
+            }
+
+            .growth-approach-content p {
+                font-size: 17px;
+                line-height: 1.85;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .digital-growth-approach-section {
+                padding: 50px 18px 45px;
+            }
+
+            .growth-approach-content h2 {
+                font-size: 30px;
+                line-height: 1.25;
+                margin-bottom: 24px;
+            }
+
+            .growth-approach-content p {
+                font-size: 16px;
+                line-height: 1.9;
+            }
+
+        }
+
+        /* =========================
+   FAQ SECTION
+========================= */
+
+        .faq-dark-section {
+            width: 100%;
+            background: #071300;
+            padding: 55px 0 70px;
+            overflow: hidden;
+        }
+
+        /* =========================
+   HEADING
+========================= */
+
+        .faq-heading {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 16px;
+        }
+
+        .faq-heading h2 {
+            color: #ffffff;
+            font-size: 64px;
+            line-height: 1.1;
+            font-weight: 700;
+            margin-bottom: 0;
+            letter-spacing: -1px;
+        }
+
+        /* =========================
+   FAQ WRAPPER
+========================= */
+
+        .faq-wrapper {
+            width: 100%;
+        }
+
+        /* =========================
+   FAQ ITEM
+========================= */
+
+        .faq-item {
+            margin-bottom: 16px;
+        }
+
+        /* =========================
+   QUESTION
+========================= */
+
+        .faq-question {
+            width: 100%;
+            background: #0b0f10;
+            border: none;
+            outline: none;
+            border-radius: 10px;
+            padding: 18px 22px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: 400;
+            text-align: left;
+            transition: 0.3s ease;
+        }
+
+        .faq-question.active {
+            color: #17b092;
+        }
+
+        .faq-question:hover {
+            background: #101516;
+        }
+
+        /* =========================
+   ICON
+========================= */
+
+        .faq-icon {
+            font-size: 28px;
+            line-height: 1;
+            font-weight: 300;
+            min-width: 18px;
+        }
+
+        /* =========================
+   ANSWER
+========================= */
+
+        .faq-answer {
+            display: none;
+            padding: 18px 10px 8px 10px;
+        }
+
+        .faq-answer.active {
+            display: block;
+        }
+
+        .faq-answer p {
+            color: #ffffff;
+            font-size: 20px;
+            line-height: 1.75;
+            font-weight: 400;
+            margin-bottom: 0;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1400px) {
+
+            .faq-heading h2 {
+                font-size: 56px;
+            }
+
+            .faq-question {
+                font-size: 20px;
+            }
+
+            .faq-answer p {
+                font-size: 18px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .faq-heading h2 {
+                font-size: 48px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .faq-dark-section {
+                padding: 50px 0 60px;
+            }
+
+            .faq-heading {
+                margin-bottom: 34px;
+            }
+
+            .faq-heading h2 {
+                font-size: 42px;
+            }
+
+            .faq-question {
+                font-size: 18px;
+                padding: 16px 18px;
+            }
+
+            .faq-answer p {
+                font-size: 17px;
+                line-height: 1.8;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .faq-heading h2 {
+                font-size: 34px;
+            }
+
+            .faq-question {
+                font-size: 17px;
+                gap: 12px;
+            }
+
+            .faq-icon {
+                font-size: 24px;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .faq-dark-section {
+                padding: 45px 15px 50px;
+            }
+
+            .faq-heading {
+                margin-bottom: 28px;
+                padding-bottom: 14px;
+            }
+
+            .faq-heading h2 {
+                font-size: 28px;
+                line-height: 1.25;
+            }
+
+            .faq-question {
+                font-size: 15px;
+                padding: 15px 16px;
+                border-radius: 8px;
+            }
+
+            .faq-answer {
+                padding: 16px 4px 6px;
+            }
+
+            .faq-answer p {
+                font-size: 15px;
+                line-height: 1.8;
+            }
+
+        }
+
+        /* =========================
+   ACCORDION SCRIPT STYLE
+========================= */
+
+        /* =========================
+   FOOTER SECTION
+========================= */
+
+        .footer-dark-section {
+            position: relative;
+            width: 100%;
+            background: #071300;
+            overflow: hidden;
+            padding-top: 55px;
+        }
+
+        /* =========================
+   BACKGROUND SHAPE
+========================= */
+
+        .footer-shape {
+            position: absolute;
+            left: -60px;
+            top: 35px;
+            opacity: 0.06;
+            z-index: 1;
+        }
+
+        .footer-shape img {
+            width: 520px;
+        }
+
+        /* =========================
+   FOOTER ROW
+========================= */
+
+        .footer-row {
+            position: relative;
+            z-index: 3;
+            padding: 0 55px 28px;
+        }
+
+        /* =========================
+   FOOTER ABOUT
+========================= */
+
+        .footer-logo {
+            display: inline-block;
+            margin-bottom: 32px;
+        }
+
+        .footer-logo img {
+            width: 420px;
+            max-width: 100%;
+        }
+
+        .footer-about p {
+            color: #ffffff;
+            font-size: 24px;
+            line-height: 1.65;
+            font-weight: 400;
+            max-width: 500px;
+            margin-bottom: 42px;
+        }
+
+        /* =========================
+   SOCIALS
+========================= */
+
+        .footer-socials {
+            display: flex;
+            align-items: center;
+            gap: 38px;
+        }
+
+        .footer-socials a {
+            color: #9cf5de;
+            font-size: 56px;
+            transition: 0.3s ease;
+        }
+
+        .footer-socials a:hover {
+            color: #1db192;
+        }
+
+        /* =========================
+   TITLES
+========================= */
+
+        .footer-links h3,
+        .footer-contact h3 {
+            color: #8ff0db;
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            line-height: 1.1;
+        }
+
+        /* =========================
+   QUICK LINKS
+========================= */
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 24px;
+        }
+
+        .footer-links ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 26px;
+            font-weight: 400;
+            transition: 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .footer-links ul li a.active {
+            color: #1db192;
+        }
+
+        .footer-links ul .footer-submenu {
+            list-style: none;
+            margin-top: 12px;
+            margin-left: 0;
+            padding-left: 18px;
+            opacity: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .footer-links ul li.open>.footer-submenu {
+            opacity: 1;
+            max-height: 999px;
+        }
+
+        .footer-links ul .footer-submenu {
+            transition: opacity 0.3s ease, max-height 0.3s ease;
+        }
+
+        .footer-links ul .footer-submenu li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links ul .footer-submenu li a {
+            color: #d6f7ee;
+            font-size: 20px;
+            display: block;
+        }
+
+        .footer-links ul .footer-submenu li a:hover {
+            color: #1db192;
+        }
+
+        .footer-links ul li>a span {
+            margin-left: 18px;
+            transition: transform 0.3s ease;
+        }
+
+        .footer-links ul li.open>a span {
+            transform: rotate(180deg);
+        }
+
+        .footer-links ul li a span {
+            font-size: 14px;
+            margin-left: 18px;
+            position: relative;
+            top: -2px;
+        }
+
+        .footer-links ul li a:hover {
+            color: #1db192;
+        }
+
+        /* =========================
+   CONTACT
+========================= */
+
+        .footer-contact ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-contact ul li {
+            color: #ffffff;
+            font-size: 24px;
+            line-height: 1.75;
+            margin-bottom: 28px;
+            font-weight: 400;
+        }
+
+        /* =========================
+   MAP
+========================= */
+
+        .footer-map {
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .footer-map iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* =========================
+   BOTTOM BAR
+========================= */
+
+        .footer-bottom {
+            width: 100%;
+            background: #31d66f;
+            text-align: center;
+            padding: 18px 20px;
+            margin-top: 28px;
+        }
+
+        .footer-bottom p {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 400;
+            margin-bottom: 0;
+        }
+
+        /* =========================
+   RESPONSIVE
+========================= */
+
+        @media(max-width:1600px) {
+
+            .footer-links h3,
+            .footer-contact h3 {
+                font-size: 48px;
+            }
+
+            .footer-about p,
+            .footer-contact ul li,
+            .footer-links ul li a {
+                font-size: 22px;
+            }
+
+        }
+
+        @media(max-width:1400px) {
+
+            .footer-row {
+                padding: 0 40px 25px;
+            }
+
+            .footer-logo img {
+                width: 360px;
+            }
+
+            .footer-links h3,
+            .footer-contact h3 {
+                font-size: 42px;
+            }
+
+        }
+
+        @media(max-width:1200px) {
+
+            .footer-row {
+                row-gap: 50px;
+            }
+
+            .footer-links h3,
+            .footer-contact h3 {
+                font-size: 36px;
+                margin-bottom: 30px;
+            }
+
+            .footer-about p,
+            .footer-contact ul li,
+            .footer-links ul li a {
+                font-size: 20px;
+            }
+
+        }
+
+        @media(max-width:991px) {
+
+            .footer-dark-section {
+                padding-top: 50px;
+            }
+
+            .footer-row {
+                padding: 0 25px 25px;
+                row-gap: 45px;
+            }
+
+            .footer-map {
+                height: 350px;
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .footer-logo img {
+                width: 300px;
+            }
+
+            .footer-about p {
+                font-size: 18px;
+            }
+
+            .footer-links h3,
+            .footer-contact h3 {
+                font-size: 30px;
+            }
+
+            .footer-links ul li a,
+            .footer-contact ul li {
+                font-size: 18px;
+            }
+
+            .footer-socials a {
+                font-size: 42px;
+            }
+
+            .footer-bottom p {
+                font-size: 22px;
+            }
+
+        }
+
+        @media(max-width:576px) {
+
+            .footer-dark-section {
+                padding-top: 45px;
+            }
+
+            .footer-row {
+                padding: 0 18px 20px;
+            }
+
+            .footer-logo {
+                margin-bottom: 24px;
+            }
+
+            .footer-logo img {
+                width: 240px;
+            }
+
+            .footer-about p {
+                font-size: 16px;
+                margin-bottom: 30px;
+            }
+
+            .footer-socials {
+                gap: 28px;
+            }
+
+            .footer-socials a {
+                font-size: 34px;
+            }
+
+            .footer-links h3,
+            .footer-contact h3 {
+                font-size: 26px;
+                margin-bottom: 24px;
+            }
+
+            .footer-links ul li {
+                margin-bottom: 18px;
+            }
+
+            .footer-links ul li a,
+            .footer-contact ul li {
+                font-size: 16px;
+                line-height: 1.7;
+            }
+
+            .footer-map {
+                height: 280px;
+            }
+
+            .footer-bottom {
+                padding: 15px;
+            }
+
+            .footer-bottom p {
+                font-size: 18px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+     NAVBAR
+========================= -->
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid px-lg-5 px-4">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="index.html">
+                <img src="mdsolutions.png" alt="logo">
+            </a>
+
+            <!-- MOBILE TOGGLE -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENU -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+
+                <ul class="navbar-nav align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" style="color:#1AAC8B;">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu" style="background-color:#000; border:none;">
+                            <li><a class="dropdown-item" href="seo.html" style="color:#1AAC8B;"
+                                    onmouseover="this.style.backgroundColor='#111'"
+                                    onmouseout="this.style.backgroundColor='transparent'">SEO</a></li>
+                            <li><a class="dropdown-item" href="ppc.html" style="color:#1AAC8B;"
+                                    onmouseover="this.style.backgroundColor='#111'"
+                                    onmouseout="this.style.backgroundColor='transparent'">PPC</a></li>
+                            <li><a class="dropdown-item" href="social-media-marketing.html" style="color:#1AAC8B;"
+                                    onmouseover="this.style.backgroundColor='#111'"
+                                    onmouseout="this.style.backgroundColor='transparent'">Social Media Marketing</a>
+                            </li>
+                            <li><a class="dropdown-item" href="content-marketing.html" style="color:#1AAC8B;"
+                                    onmouseover="this.style.backgroundColor='#111'"
+                                    onmouseout="this.style.backgroundColor='transparent'">Content Marketing</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="locations.html" data-bs-toggle="dropdown">
+                            Locations
+                        </a>
+                        <ul class="dropdown-menu" style="background-color:#000; border:none;">
+                            <li><a class="dropdown-item" href="digital-marketing-agency-in-new-york.html"
+                                    style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'"
+                                    onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In
+                                    New York</a></li>
+                            <li><a class="dropdown-item" href="digital-marketing-agency-in-texas.html"
+                                    style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'"
+                                    onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In
+                                    Texas</a></li>
+                            <li><a class="dropdown-item" href="digital-marketing-agency-in-florida.html"
+                                    style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'"
+                                    onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In
+                                    Florida</a></li>
+                            <li><a class="dropdown-item" href="digital-marketing-agency-in-california.html"
+                                    style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'"
+                                    onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In
+                                    California</a></li>
+                            <li><a class="dropdown-item" href="digital-marketing-agency-in-washington.html"
+                                    style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'"
+                                    onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In
+                                    Washington</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="blogs.html">Blogs</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfolio</a>
+                    </li> -->
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about-us.html">About Us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- BUTTON -->
+            <a href="contact-us.html" class="call-btn d-none d-lg-inline-block">
+                Book A Call
+            </a>
+
+        </div>
+    </nav>
+
+    <!-- =========================
+     HERO SECTION
+========================= -->
+
+    <section class="hero-section">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container position-relative">
+
+            <div class="hero-content">
+
+                <h1 class="hero-title">
+                    Leading Digital Marketing Agency
+                </h1>
+
+                <p class="hero-text">
+                    We combine creativity, data, and technology to help businesses grow.
+                    Our full-service digital marketing services deliver measurable results
+                </p>
+
+                <button class="hero-btn">
+                    Lets Start
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+     ABOUT SECTION
+========================= -->
+
+    <section class="about-section">
+        <div class="container-fluid">
+
+            <div class="row align-items-start gx-5">
+
+                <!-- LEFT IMAGE -->
+                <div class="col-lg-6">
+
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1974&auto=format&fit=crop"
+                            alt="">
+                    </div>
+
+                </div>
+
+                <!-- RIGHT CONTENT -->
+                <div class="col-lg-6">
+
+                    <div class="about-content">
+
+                        <h2>
+                            Award Winning Digital
+                            <br>
+                            Marketing Agency
+                        </h2>
+
+                        <div class="content-border">
+
+                            <p>
+                                At MD Digital, we know that big results don’t just happen they come from experience,
+                                smart strategies, and a little bit of creativity. As a
+                                <strong>digital marketing agency</strong>,
+                                we’ve spent years helping US businesses of all sizes grow online, get noticed,
+                                and connect with the right customers.
+                            </p>
+
+                            <p>
+                                We’re not here just to chase the biggest brands or the biggest budgets.
+                                We partner with businesses that are ready to take their online presence to the next
+                                level
+                                the ones who want real growth that lasts.
+                            </p>
+
+                            <p>
+                                Our team has mastered a range of digital marketing solutions,
+                                from SEO and PPC to web development and full-service digital marketing.
+                                But more importantly, we focus on what actually works for your business,
+                                not just what sounds impressive on paper.
+                            </p>
+
+                            <p>
+                                Simply put, we help US businesses compete, win, and grow,
+                                no matter your size or budget. With MD Digital,
+                                you’re not just hiring a digital marketing agency;
+                                you’re gaining a partner who cares about your success
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+     ABOUT DARK SECTION
+========================= -->
+
+    <section class="about-dark-section">
+
+        <!-- LEFT SHAPE -->
+        <div class="floating-shape">
+            <img src="coronaa.png" alt="">
+        </div>
+
+        <div class="container-fluid h-100">
+
+            <div class="row g-0 h-100 align-items-center">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-7">
+
+                    <div class="about-dark-content">
+
+                        <h2>
+                            About MD solutions
+                        </h2>
+
+                        <div class="dark-content-box">
+
+                            <p>
+                                MD solutions is a results-driven digital marketing agency helping businesses grow
+                                online.
+                                We specialize in <strong>digital marketing services</strong> including SEO, PPC, social
+                                media
+                                marketing, web development, and AI-powered solutions to boost visibility,
+                                engagement, and ROI. Our mission is to deliver smart strategies and measurable
+                                results that help brands succeed in the digital world.
+                            </p>
+
+                            <p>
+                                We partner with businesses of all sizes to create customized
+                                <strong>digital marketing services</strong> and campaigns that drive traffic,
+                                increase conversions, and build lasting customer relationships.
+                                At MD solutions, innovation, data-driven insights,
+                                and creativity guide everything we do turning your digital goals into real growth.
+                            </p>
+
+                        </div>
+
+                        <a href="contact-us.html" class="dark-btn">
+                            Lets Start
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT IMAGE -->
+                <div class="col-lg-5">
+
+                    <div class="right-image">
+
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1974&auto=format&fit=crop"
+                            alt="">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+     CORE VALUES SECTION
+========================= -->
+
+    <section class="core-values-section">
+
+        <div class="container">
+
+            <!-- HEADING -->
+            <div class="values-heading">
+
+                <h2>Our Core Values</h2>
+
+                <p>
+                    At MD Digital, everything we do revolves around our core values.
+                    From strategy to execution, these principles guide how we deliver
+                    exceptional digital marketing services and ensure your business
+                    achieves measurable growth.
+                </p>
+
+            </div>
+
+            <!-- VALUE CARDS -->
+            <div class="row g-4">
+
+                <!-- CARD 1 -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="value-card">
+
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1974&auto=format&fit=crop"
+                            alt="">
+
+                        <div class="value-overlay"></div>
+
+                        <div class="value-content">
+
+                            <div class="value-icon">
+                                <!-- Font Awesome handshake icon -->
+                                <i class="fas fa-handshake" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>Transparent</h3>
+
+                                <p>
+                                    We believe in full transparency with our clients.
+                                    From detailed reporting metrics to well crafted
+                                    campaign strategies, you’ll always know what
+                                    we’re doing and why. Our approach to online
+                                    marketing is built on trust, keeping you informed
+                                    at every step of the way.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="value-card">
+
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop"
+                            alt="">
+
+                        <div class="value-overlay"></div>
+
+                        <div class="value-content">
+
+                            <div class="value-icon">
+                                <i class="fas fa-cogs" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>Resourceful & Available</h3>
+
+                                <p>
+                                    Your business needs partners who are proactive
+                                    and always ready to help. Our team is accessible,
+                                    responsive, and committed to providing innovative
+                                    solutions for every challenge. Whether it’s search
+                                    engine optimization social media campaign we
+                                    ensure your business remains visible.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="value-card">
+
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop"
+                            alt="">
+
+                        <div class="value-overlay"></div>
+
+                        <div class="value-content">
+
+                            <div class="value-icon">
+                                <i class="fas fa-user-tie" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>Experienced</h3>
+
+                                <p>
+                                    With years of experience in SEO, PPC
+                                    management, web development, and digital
+                                    marketing, we understand what strategies
+                                    drive traffic, increase sales, and build lasting
+                                    customer relationships. Our experience
+                                    ensures your business can reach its full
+                                    potential through tested and effective tactics.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="value-card">
+
+                        <img src="https://images.unsplash.com/photo-1556155092-490a1ba16284?q=80&w=1974&auto=format&fit=crop"
+                            alt="">
+
+                        <div class="value-overlay"></div>
+
+                        <div class="value-content">
+
+                            <div class="value-icon">
+                                <i class="fa-solid fa-chart-line" aria-hidden="true"
+                                    style="font-size:28px; color:#19b79b;"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>Results-Driven</h3>
+
+                                <p>
+                                    We define success by the growth we drive for
+                                    your business. Whether it’s
+                                    focused on SEO or social media marketing, is
+                                    crafted with the objective of maximizing your
+                                    return on investment. Our approach
+                                    prioritizes delivering clear, measurable
+                                    outcomes that have a direct impact on your
+                                    profitability.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+     WHY CHOOSE SECTION
+========================= -->
+
+    <section class="why-choose-section">
+
+        <!-- BACKGROUND SHAPE -->
+        <div class="shape-bg">
+            <img src="coronaa.png" alt="">
+        </div>
+
+        <div class="container-fluid">
+
+            <div class="why-content">
+
+                <!-- HEADING -->
+                <h2>
+                    Why Choose MD solutions
+                </h2>
+
+                <!-- TEXT -->
+                <p>
+                    At MD solutions, we’re all about combining innovative thinking
+                    with practical solutions through our
+                    <strong>full digital marketing services.</strong>
+                    Inspired by forward-thinking brands like Tesla, we craft
+                    results-driven strategies that help businesses grow, rank,
+                    and thrive. Our expertise in
+                    <strong>SEO,</strong>
+                    data-driven strategies, and comprehensive project evaluation
+                    ensures that your business stands out in competitive markets.
+                    By blending cutting-edge technology with smart, actionable
+                    insights, we turn your ideas into real, measurable success.
+                </p>
+
+                <!-- BUTTON -->
+                <a href="contact-us.html" class="why-btn">
+                    Lets Start
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+     SERVICES GROWTH SECTION
+========================= -->
+
+    <section class="services-growth-section">
+
+        <div class="container">
+
+            <!-- HEADING -->
+            <div class="services-heading">
+
+                <h2>
+                    How Our Services Help Your Business Grow
+                </h2>
+
+            </div>
+
+            <!-- SERVICES GRID -->
+            <div class="row g-4">
+
+                <!-- CARD 1 -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="service-growth-card">
+
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop"
+                            alt="">
+
+                        <div class="service-overlay"></div>
+
+                        <div class="service-content">
+
+                            <div class="service-icon">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            </div>
+
+                            <div class="service-text">
+
+                                <h3>
+                                    SEO (Search Engine Optimization)
+                                </h3>
+
+                                <p>
+                                    Boost your online visibility and attract
+                                    qualified traffic with our expert SEO services.
+                                    From keyword research and on-page
+                                    optimization to link building and local SEO,
+                                    we help your business rank higher and grow
+                                    consistently.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="service-growth-card">
+
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop"
+                            alt="">
+
+                        <div class="service-overlay"></div>
+
+                        <div class="service-content">
+
+                            <div class="service-icon">
+                                <i class="fa-solid fa-bullseye"></i>
+
+                            </div>
+
+                            <div class="service-text">
+
+                                <h3>
+                                    PPC & Google Ads Management
+                                </h3>
+
+                                <p>
+                                    Get immediate results with targeted PPC
+                                    campaigns and Google Ads management.
+                                    Our services drive traffic, generate leads,
+                                    and maximize ROI with data driven strategies
+                                    designed for your business goals.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="service-growth-card">
+
+                        <img src="https://images.unsplash.com/photo-1611162618071-b39a2ec055fb?q=80&w=2074&auto=format&fit=crop"
+                            alt="">
+
+                        <div class="service-overlay"></div>
+
+                        <div class="service-content">
+
+                            <div class="service-icon">
+                                <i class="fa-solid fa-hashtag"></i>
+
+                            </div>
+
+                            <div class="service-text">
+
+                                <h3>
+                                    Social Media Marketing
+                                </h3>
+
+                                <p>
+                                    Engage your audience and grow your brand
+                                    on platforms like Facebook and Instagram,
+                                    where your customers are most active.
+                                    Our social media marketing services combine
+                                    creative content, targeted campaigns, and
+                                    analytics to deliver measurable results.
+                                    We help you build lasting connections with your
+                                    followers, increase engagement, and drive
+                                    conversions
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="service-growth-card">
+
+                        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=2070&auto=format&fit=crop"
+                            alt="">
+
+                        <div class="service-overlay"></div>
+
+                        <div class="service-content">
+
+                            <div class="service-icon">
+                                <i class="fa-solid fa-code"></i>
+
+                            </div>
+
+                            <div class="service-text">
+
+                                <h3>
+                                    Web Development
+                                </h3>
+
+                                <p>
+                                    Your website is like your online store it’s
+                                    where first impressions are made. Our web
+                                    development services create fast, responsive,
+                                    and easy-to-use websites that not only look
+                                    great but also turn visitors into loyal
+                                    customers. We design every site to align with
+                                    your digital marketing strategy, ensuring it
+                                    works smoothly and supports your business
+                                    goals.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+     TESTIMONIAL GALLERY SECTION
+========================= -->
+
+    <section class="testimonial-gallery-section">
+
+        <div class="container">
+
+            <!-- HEADING -->
+            <div class="gallery-heading">
+
+                <h2>They’re actually Great</h2>
+
+            </div>
+
+            <!-- IMAGE GRID -->
+            <div class="gallery-wrapper">
+
+                <!-- IMAGE 1 -->
+                <div class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop"
+                        alt="">
+                </div>
+
+                <!-- IMAGE 2 -->
+                <div class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=1974&auto=format&fit=crop"
+                        alt="">
+                </div>
+
+                <!-- IMAGE 3 -->
+                <div class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop"
+                        alt="">
+                </div>
+
+                <!-- IMAGE 4 -->
+                <div class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop"
+                        alt="">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+     BRANDS SLIDER SECTION
+========================= -->
+
+    <section class="brands-slider-section">
+
+        <div class="container">
+
+            <!-- HEADING -->
+            <div class="brands-heading">
+
+                <h2>
+                    We're proud to have worked with
+                </h2>
+
+            </div>
+
+            <!-- SLIDER -->
+            <div class="brands-slider-wrapper">
+
+                <!-- LEFT ARROW -->
+                <button class="brand-arrow left-arrow">
+                    &#10094;
+                </button>
+
+                <!-- BRANDS -->
+                <div class="brands-slider">
+
+                    <!-- BRAND 1 -->
+                    <!-- <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="">
+                </div> -->
+
+                    <!-- BRAND 2 -->
+                    <div class="brand-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="">
+                    </div>
+
+                    <!-- BRAND 3 -->
+                    <div class="brand-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="">
+                    </div>
+
+                    <!-- BRAND 4 -->
+                    <div class="brand-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg"
+                            alt="">
+                    </div>
+
+                    <!-- BRAND 5 -->
+                    <div class="brand-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="">
+                    </div>
+
+                </div>
+
+                <!-- RIGHT ARROW -->
+                <button class="brand-arrow right-arrow">
+                    &#10095;
+                </button>
+
+            </div>
+
+            <!-- DOTS -->
+            <div class="brands-dots">
+
+                <!-- <span></span> -->
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="active"></span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+     TESTIMONIAL SECTION
+========================= -->
+
+    <section class="strategy-results-section">
+
+        <div class="container-fluid">
+
+            <!-- HEADING -->
+            <div class="strategy-heading">
+
+                <h2>
+                    How We Turn Strategy Into Results
+                </h2>
+
+            </div>
+
+            <!-- TESTIMONIAL WRAPPER -->
+            <div class="testimonial-wrapper">
+
+                <!-- LEFT ARROW -->
+                <button class="testimonial-arrow left-arrow">
+                    &#10094;
+                </button>
+
+                <!-- TESTIMONIAL CONTENT -->
+                <div class="testimonial-content">
+
+                    <p class="testimonial-text">
+                        MD solutions boosted our SEO and social media presence,
+                        driving more traffic and leads. Highly recommend their
+                        services!
+                    </p>
+
+                    <h4>
+                        Michael Roberts
+                    </h4>
+
+                    <span>
+                        Marketing Director at InnovateTech Solutions
+                    </span>
+
+                </div>
+
+                <!-- RIGHT ARROW -->
+                <button class="testimonial-arrow right-arrow">
+                    &#10095;
+                </button>
+
+            </div>
+
+            <!-- DOTS -->
+            <div class="testimonial-dots">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+     DIGITAL AGENCY SECTION
+========================= -->
+
+    <section class="digital-agency-section">
+
+        <div class="container-fluid h-100">
+
+            <div class="row g-0 align-items-stretch h-100">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6">
+
+                    <div class="agency-content">
+
+                        <!-- HEADING -->
+                        <h2>
+                            A Digital Marketing Agency
+                            <br>
+                            Like No Other
+                        </h2>
+
+                        <!-- LIST -->
+                        <ul class="agency-list">
+
+                            <li>
+                                <strong>Digital Marketing Solutions</strong>
+                                Leverage <strong>cutting edge technology</strong>
+                                and <strong>online marketing strategies</strong>
+                                to drive growth.
+                            </li>
+
+                            <li>
+                                <strong>SEO & SEM Expertise</strong>
+                                Rank higher on <strong>Google</strong>
+                                and attract <strong>targeted traffic.</strong>
+                            </li>
+
+                            <li>
+                                <strong>Data Driven Marketing:</strong>
+                                Maximize <strong>ROI</strong> with
+                                <strong>data-driven campaigns</strong>
+                                and analytics.
+                            </li>
+
+                            <li>
+                                <strong>Social Media Marketing:</strong>
+                                Build brand awareness and
+                                <strong>lead generation on Instagram,
+                                    Facebook, and LinkedIn.</strong>
+                            </li>
+
+                            <li>
+                                <strong>CRO:</strong>
+                                Boost website performance and
+                                <strong>conversion rates</strong>
+                                to increase sales.
+                            </li>
+
+                            <li>
+                                <strong>Content Marketing:</strong>
+                                Create <strong>high quality content</strong>
+                                that strengthens brand authority and
+                                supports <strong>SEO</strong>
+                            </li>
+
+                        </ul>
+
+                        <!-- BUTTON -->
+                        <a href="contact-us.html" class="agency-btn">
+                            Lets Start
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT IMAGE -->
+                <div class="col-lg-6">
+
+                    <div class="agency-image">
+
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1974&auto=format&fit=crop"
+                            alt="">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+     DIGITAL GROWTH APPROACH SECTION
+========================= -->
+
+    <section class="digital-growth-approach-section">
+
+        <div class="container-fluid">
+
+            <div class="growth-approach-content">
+
+                <!-- HEADING -->
+                <h2>
+                    Our Approach to Digital Marketing That Drives Growth
+                </h2>
+
+                <!-- DESCRIPTION -->
+                <p>
+                    At <strong>MD Digital</strong>, we focus on understanding your business,
+                    your goals, and your audience before creating any strategy.
+                    Every campaign we run is carefully planned, executed, and optimized
+                    to deliver measurable results. We combine creativity, data,
+                    and collaboration to ensure your business grows efficiently,
+                    stays ahead of the competition, and achieves real impact online.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+     FAQ SECTION
+========================= -->
+
+    <section class="faq-dark-section">
+
+        <div class="container">
+
+            <!-- HEADING -->
+            <div class="faq-heading">
+
+                <h2>
+                    Frequently Asked Questions
+                </h2>
+
+            </div>
+
+            <!-- FAQ ACCORDION -->
+            <div class="faq-wrapper">
+
+                <!-- FAQ ITEM 1 -->
+                <div class="faq-item active">
+
+                    <button class="faq-question active">
+
+                        <span class="faq-icon">−</span>
+
+                        <span>
+                            1. What services does MD Digital offer?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer active">
+
+                        <p>
+                            We provide comprehensive digital marketing services,
+                            including SEO, PPC and Google Ads management,
+                            web development, and social media marketing —
+                            everything your business needs to grow online.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FAQ ITEM 2 -->
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        <span class="faq-icon">+</span>
+
+                        <span>
+                            2. How does your digital marketing agency work with clients?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            We start with strategy, research your market,
+                            create customized campaigns, and continuously optimize
+                            performance to maximize results.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FAQ ITEM 3 -->
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        <span class="faq-icon">+</span>
+
+                        <span>
+                            3. Do you work with small businesses or startups?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Yes. We work with startups, local businesses,
+                            and growing brands across multiple industries.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FAQ ITEM 4 -->
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        <span class="faq-icon">+</span>
+
+                        <span>
+                            4. How long does it take to see results from digital marketing?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Results depend on your goals and competition,
+                            but most campaigns begin showing measurable growth
+                            within a few months.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FAQ ITEM 5 -->
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        <span class="faq-icon">+</span>
+
+                        <span>
+                            5. Can you handle businesses in multiple locations?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Absolutely. We create scalable strategies for businesses
+                            operating across multiple cities, regions, or countries.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FAQ ITEM 6 -->
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        <span class="faq-icon">+</span>
+
+                        <span>
+                            6. How do you measure success for campaigns?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            We track traffic, rankings, leads, conversions,
+                            engagement, and ROI using advanced analytics tools.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FAQ ITEM 7 -->
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        <span class="faq-icon">+</span>
+
+                        <span>
+                            7. What makes MD Digital different from other agencies?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            We combine creativity, performance marketing,
+                            transparency, and data-driven execution
+                            to deliver measurable growth.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FAQ ITEM 8 -->
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        <span class="faq-icon">+</span>
+
+                        <span>
+                            8. Can you create custom strategies for my industry?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Yes. Every strategy is customized based on your industry,
+                            audience, business goals, and competition.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FAQ ITEM 9 -->
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        <span class="faq-icon">+</span>
+
+                        <span>
+                            9. Do I need a big budget to work with MD Digital?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            No. We offer scalable solutions for businesses
+                            of different sizes and budgets.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FAQ ITEM 10 -->
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        <span class="faq-icon">+</span>
+
+                        <span>
+                            10. How do I get started with MD Digital?
+                        </span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Simply contact our team, schedule a consultation,
+                            and we’ll create a growth strategy tailored to your business.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+     FOOTER SECTION
+========================= -->
+
+    <footer class="footer-dark-section">
+
+        <!-- BACKGROUND SHAPE -->
+        <div class="footer-shape">
+            <img src="https://i.imgur.com/2wYQZ6v.png" alt="">
+        </div>
+
+        <div class="container-fluid">
+
+            <div class="row footer-row">
+
+                <!-- FOOTER ABOUT -->
+                <div class="col-xl-4 col-lg-4 col-md-6">
+
+                    <div class="footer-about">
+
+                        <!-- LOGO -->
+                        <a href="index.html" class="footer-logo">
+                            <img src="mdsolutions.png" alt="">
+                        </a>
+
+                        <!-- TEXT -->
+                        <p>
+                            Summarize your business so the
+                            visitor can learn about your offerings
+                            from any page on your website.
+                        </p>
+
+                        <!-- SOCIAL -->
+                        <!-- <div class="footer-socials">
+
+                            <a href="#">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+
+                        </div> -->
+
+                    </div>
+
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="col-xl-2 col-lg-3 col-md-6">
+
+                    <div class="footer-links">
+
+                        <h3>
+                            Quick Links
+                        </h3>
+
+                        <ul>
+
+                            <li>
+                                <a href="index.html" class="active">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Services
+                                    <span><i class="fas fa-chevron-down"></i></span>
+                                </a>
+                                <ul class="footer-submenu">
+                                    <li><a href="seo.html">SEO</a></li>
+                                    <li><a href="ppc.html">PPC</a></li>
+                                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                                    <li><a href="content-marketing.html">Content Marketing</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <a href="locations.html">
+                                    Locations
+                                    <span><i class="fas fa-chevron-down"></i></span>
+                                </a>
+                                <ul class="footer-submenu">
+                                    <li><a href="digital-marketing-agency-in-newyork.html">Digital Marketing Agency In
+                                            New York</a></li>
+                                    <li><a href="digital-marketing-agency-in-texas.html">Digital Marketing Agency In
+                                            Texas</a></li>
+                                    <li><a href="digital-marketing-agency-in-florida.html">Digital Marketing Agency In
+                                            Florida</a></li>
+                                    <li><a href="digital-marketing-agency-in-california.html">Digital Marketing Agency
+                                            In California</a></li>
+                                    <li><a href="digital-marketing-agency-in-washington.html">Digital Marketing Agency
+                                            In Washington</a></li>
+                                </ul>
+                            </li>
+
+                            <!-- <li>
+                                <a href="blogs.html">
+                                    Blogs
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="portfolio.html">
+                                    Portfolio
+                                </a>
+                            </li> -->
+
+                            <li>
+                                <a href="about-us.html">
+                                    About Us
+                                </a>
+                            </li>
+                            <li>
+                                <a href="privacy-policy.html">
+                                    Privacy Policy
+                                </a>
+                            </li>
+                            <li>
+                                <a href="refund-policy.html">
+                                    Refund Policy
+                                </a>
+                            </li>
+                            <li>
+                                <a href="term-and-conditions.html">
+                                    Terms and Conditions
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <!-- CONTACT -->
+                <div class="col-xl-3 col-lg-5 col-md-6">
+
+                    <div class="footer-contact">
+
+                        <h3>
+                            Get In Touch
+                        </h3>
+
+                        <ul>
+
+                            <li>
+                                Email: info@mdservicessolutions.com
+
+                            </li>
+
+                            <li>
+                                Phone: +17123562142
+                            </li>
+
+                            <li>
+                                Location: 8646 18th Ave #3 Brooklyn NY 11214
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <!-- MAP -->
+                <div class="col-xl-3 col-lg-12 col-md-6">
+
+                    <div class="footer-map">
+
+                     <iframe
+    src="https://maps.google.com/maps?q=18904%20Longhouge%20PL%20Leesburg,%20VA%2020176&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    allowfullscreen=""
+    loading="lazy">
+</iframe>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+
+            <p>
+                © All Rights Reserved. | Designed by <a href="https://zulqarnainabbass.com" target="_blank">ZA Digital Agency</a>
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        const faqQuestions = document.querySelectorAll('.faq-question');
+
+        faqQuestions.forEach(question => {
+
+            question.addEventListener('click', () => {
+
+                const currentItem = question.parentElement;
+                const currentAnswer = currentItem.querySelector('.faq-answer');
+                const currentIcon = question.querySelector('.faq-icon');
+                const wasActive = currentAnswer.classList.contains('active');
+
+                // CLOSE ALL
+                document.querySelectorAll('.faq-item').forEach(item => {
+
+                    item.querySelector('.faq-answer').classList.remove('active');
+                    item.querySelector('.faq-question').classList.remove('active');
+                    item.querySelector('.faq-icon').innerHTML = '+';
+
+                });
+
+                // TOGGLE CURRENT
+                if (!wasActive) {
+
+                    currentAnswer.classList.add('active');
+                    question.classList.add('active');
+                    currentIcon.innerHTML = '−';
+
+                }
+
+            });
+
+        });
+
+        const brandsSlider = document.querySelector('.brands-slider');
+        const brandItems = Array.from(document.querySelectorAll('.brand-item'));
+        const brandDots = Array.from(document.querySelectorAll('.brands-dots span'));
+        const brandLeftArrow = document.querySelector('.brands-slider-section .left-arrow');
+        const brandRightArrow = document.querySelector('.brands-slider-section .right-arrow');
+        let currentBrandIndex = 0;
+
+        function updateBrandSlider(index) {
+            currentBrandIndex = Math.max(0, Math.min(index, brandItems.length - 1));
+            const activeItem = brandItems[currentBrandIndex];
+            if (!activeItem || !brandsSlider) return;
+
+            const centerOffset = activeItem.offsetLeft - (brandsSlider.clientWidth - activeItem.clientWidth) / 2;
+            brandsSlider.scrollTo({ left: centerOffset, behavior: 'smooth' });
+
+            brandDots.forEach((dot, dotIndex) => {
+                dot.classList.toggle('active', dotIndex === currentBrandIndex);
+            });
+        }
+
+        brandLeftArrow?.addEventListener('click', () => updateBrandSlider(currentBrandIndex - 1));
+        brandRightArrow?.addEventListener('click', () => updateBrandSlider(currentBrandIndex + 1));
+
+        brandDots.forEach((dot, dotIndex) => {
+            dot.addEventListener('click', () => updateBrandSlider(dotIndex));
+        });
+
+        window.addEventListener('load', () => updateBrandSlider(0));
+        window.addEventListener('resize', () => updateBrandSlider(currentBrandIndex));
+
+        const testimonialText = document.querySelector('.testimonial-text');
+        const testimonialName = document.querySelector('.testimonial-content h4');
+        const testimonialRole = document.querySelector('.testimonial-content span');
+        const testimonialDots = Array.from(document.querySelectorAll('.testimonial-dots span'));
+        const testimonialLeftArrow = document.querySelector('.strategy-results-section .left-arrow');
+        const testimonialRightArrow = document.querySelector('.strategy-results-section .right-arrow');
+
+        const testimonials = [
+            {
+                text: 'MD solutions boosted our SEO and social media presence, driving more traffic and leads. Highly recommend their services!',
+                name: 'Michael Roberts',
+                role: 'Marketing Director at InnovateTech Solutions'
+            },
+            {
+                text: 'Their PPC strategy delivered immediate results and a strong return on investment. We saw conversions rise within weeks.',
+                name: 'Samantha Lee',
+                role: 'Founder at BrightStart Commerce'
+            },
+            {
+                text: 'The team helped us grow our local visibility and brand awareness through outstanding content marketing and SEO.',
+                name: 'David Kim',
+                role: 'CEO at NextWave Retail'
+            },
+            {
+                text: 'Excellent communication, creative campaigns, and measurable results. Our website traffic and lead quality improved significantly.',
+                name: 'Ariana Patel',
+                role: 'Head of Growth at Pulse Digital'
+            }
+        ];
+
+        let currentTestimonialIndex = 0;
+
+        function updateTestimonial(index) {
+            currentTestimonialIndex = Math.max(0, Math.min(index, testimonials.length - 1));
+            const testimonial = testimonials[currentTestimonialIndex];
+
+            if (!testimonialText || !testimonialName || !testimonialRole) return;
+
+            testimonialText.textContent = testimonial.text;
+            testimonialName.textContent = testimonial.name;
+            testimonialRole.textContent = testimonial.role;
+
+            testimonialDots.forEach((dot, dotIndex) => {
+                dot.classList.toggle('active', dotIndex === currentTestimonialIndex);
+            });
+        }
+
+        testimonialLeftArrow?.addEventListener('click', () => {
+            updateTestimonial(currentTestimonialIndex - 1);
+            restartTestimonialAutoplay();
+        });
+        testimonialRightArrow?.addEventListener('click', () => {
+            updateTestimonial(currentTestimonialIndex + 1);
+            restartTestimonialAutoplay();
+        });
+
+        testimonialDots.forEach((dot, dotIndex) => {
+            dot.addEventListener('click', () => {
+                updateTestimonial(dotIndex);
+                restartTestimonialAutoplay();
+            });
+        });
+
+        const testimonialWrapper = document.querySelector('.testimonial-wrapper');
+        let testimonialAutoplayInterval = null;
+
+        function startTestimonialAutoplay() {
+            stopTestimonialAutoplay();
+            testimonialAutoplayInterval = setInterval(() => {
+                updateTestimonial(currentTestimonialIndex + 1);
+            }, 5000);
+        }
+
+        function stopTestimonialAutoplay() {
+            if (testimonialAutoplayInterval) {
+                clearInterval(testimonialAutoplayInterval);
+                testimonialAutoplayInterval = null;
+            }
+        }
+
+        function restartTestimonialAutoplay() {
+            startTestimonialAutoplay();
+        }
+
+        testimonialWrapper?.addEventListener('mouseenter', stopTestimonialAutoplay);
+        testimonialWrapper?.addEventListener('mouseleave', startTestimonialAutoplay);
+
+        const footerDropdownLinks = document.querySelectorAll('.footer-links > ul > li > a');
+        footerDropdownLinks.forEach(link => {
+            const submenu = link.nextElementSibling;
+            if (submenu?.classList.contains('footer-submenu')) {
+                link.addEventListener('click', event => {
+                    event.preventDefault();
+                    const parentLi = link.parentElement;
+                    const isOpen = parentLi.classList.contains('open');
+
+                    document.querySelectorAll('.footer-links li.open').forEach(item => {
+                        if (item !== parentLi) item.classList.remove('open');
+                    });
+
+                    parentLi.classList.toggle('open', !isOpen);
+                });
+            }
+        });
+
+        window.addEventListener('load', () => {
+            updateTestimonial(0);
+            startTestimonialAutoplay();
+        });
+    </script>
+</body>
+
+</html>

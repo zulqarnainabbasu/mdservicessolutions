@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MD Solutions</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="shortcut icon" href="mdsolutions_favicon.png" type="image/x-icon">
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    background:#fff;
+    padding:22px 0;
+    box-shadow:none;
+    z-index:999;
+}
+
+.navbar-brand img{
+    width:200px;
+}
+
+.navbar-nav{
+    gap:18px;
+}
+
+.nav-link{
+    color:#19b79b !important;
+    font-size:18px;
+    font-weight:400;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-link:hover{
+    color:#15a88e !important;
+}
+
+.nav-link.active::after{
+    content:'';
+    position:absolute;
+    bottom:-8px;
+    left:0;
+    width:100%;
+    height:2px;
+    background:#19b79b;
+}
+
+.dropdown-toggle::after{
+    margin-left:8px;
+    vertical-align:middle;
+}
+
+.call-btn{
+    background:#18b79b;
+    color:#fff;
+    padding:16px 48px;
+    border-radius:50px;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:500;
+    transition:.3s;
+    display:inline-block;
+}
+
+.call-btn:hover{
+    background:#119b83;
+    color:#fff;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section{
+    position:relative;
+    width:100%;
+    min-height:780px;
+    background:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop') center center/cover no-repeat;
+    display:flex;
+    align-items:center;
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.58);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:1100px;
+    padding-top:30px;
+}
+
+.hero-title{
+    color:#fff;
+    font-size:88px;
+    line-height:1.08;
+    font-weight:700;
+    margin-bottom:28px;
+}
+
+.hero-text{
+    color:#fff;
+    font-size:24px;
+    line-height:1.7;
+    max-width:1250px;
+    margin-bottom:45px;
+    font-weight:400;
+}
+
+.hero-btn{
+    background:#18b79b;
+    color:#fff;
+    border:none;
+    padding:20px 55px;
+    border-radius:60px;
+    font-size:22px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.hero-btn:hover{
+    background:#119b83;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1400px){
+
+    .hero-title{
+        font-size:74px;
+    }
+
+}
+
+@media(max-width:1200px){
+
+    .navbar-brand img{
+        width:200px;
+    }
+
+    .hero-title{
+        font-size:62px;
+    }
+
+    .hero-text{
+        font-size:21px;
+    }
+
+}
+
+@media(max-width:991px){
+
+    .navbar{
+        padding:18px 0;
+    }
+
+    .navbar-collapse{
+        margin-top:20px;
+    }
+
+    .navbar-nav{
+        gap:10px;
+    }
+
+    .call-btn{
+        margin-top:15px;
+        width:100%;
+        text-align:center;
+    }
+
+    .hero-section{
+        min-height:700px;
+        text-align:center;
+    }
+
+    .hero-content{
+        margin:auto;
+    }
+
+    .hero-title{
+        font-size:52px;
+    }
+
+    .hero-text{
+        font-size:20px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero-section{
+        min-height:650px;
+    }
+
+    .hero-title{
+        font-size:42px;
+    }
+
+    .hero-text{
+        font-size:18px;
+        line-height:1.6;
+    }
+
+    .hero-btn{
+        width:100%;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .navbar-brand img{
+        width:120px;
+    }
+
+    .hero-title{
+        font-size:34px;
+        line-height:1.2;
+    }
+
+    .hero-text{
+        font-size:16px;
+    }
+
+    .hero-section{
+        padding:80px 0;
+        min-height:auto;
+    }
+
+}
+
+/* =========================
+   FOOTER SECTION
+========================= */
+
+.footer-dark-section{
+    position:relative;
+    width:100%;
+    background:#071300;
+    overflow:hidden;
+    padding-top:55px;
+}
+
+/* =========================
+   BACKGROUND SHAPE
+========================= */
+
+.footer-shape{
+    position:absolute;
+    left:-60px;
+    top:35px;
+    opacity:0.06;
+    z-index:1;
+}
+
+.footer-shape img{
+    width:520px;
+}
+
+/* =========================
+   FOOTER ROW
+========================= */
+
+.footer-row{
+    position:relative;
+    z-index:3;
+    padding:0 55px 28px;
+}
+
+/* =========================
+   FOOTER ABOUT
+========================= */
+
+.footer-logo{
+    display:inline-block;
+    margin-bottom:32px;
+}
+
+.footer-logo img{
+    width:420px;
+    max-width:100%;
+}
+
+.footer-about p{
+    color:#ffffff;
+    font-size:24px;
+    line-height:1.65;
+    font-weight:400;
+    max-width:500px;
+    margin-bottom:42px;
+}
+
+/* =========================
+   SOCIALS
+========================= */
+
+.footer-socials{
+    display:flex;
+    align-items:center;
+    gap:38px;
+}
+
+.footer-socials a{
+    color:#9cf5de;
+    font-size:56px;
+    transition:0.3s ease;
+}
+
+.footer-socials a:hover{
+    color:#1db192;
+}
+
+/* =========================
+   TITLES
+========================= */
+
+.footer-links h3,
+.footer-contact h3{
+    color:#8ff0db;
+    font-size:56px;
+    font-weight:700;
+    margin-bottom:40px;
+    line-height:1.1;
+}
+
+/* =========================
+   QUICK LINKS
+========================= */
+
+.footer-links ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.footer-links ul li{
+    margin-bottom:24px;
+}
+
+.footer-links ul li a{
+    color:#ffffff;
+    text-decoration:none;
+    font-size:26px;
+    font-weight:400;
+    transition:0.3s ease;
+    display:inline-flex;
+    align-items:center;
+    justify-content:space-between;
+    width:100%;
+}
+
+.footer-links ul li a.active{
+    color:#1db192;
+}
+
+.footer-links ul .footer-submenu{
+    list-style:none;
+    margin-top:12px;
+    margin-left:0;
+    padding-left:18px;
+    opacity:0;
+    max-height:0;
+    overflow:hidden;
+    transition:0.3s ease;
+}
+
+.footer-links ul li.open > .footer-submenu{
+    opacity:1;
+    max-height:999px;
+}
+
+.footer-links ul .footer-submenu{
+    transition:opacity 0.3s ease, max-height 0.3s ease;
+}
+
+.footer-links ul .footer-submenu li{
+    margin-bottom:12px;
+}
+
+.footer-links ul .footer-submenu li a{
+    color:#d6f7ee;
+    font-size:20px;
+    display:block;
+}
+
+.footer-links ul .footer-submenu li a:hover{
+    color:#1db192;
+}
+
+.footer-links ul li > a span{
+    margin-left:18px;
+    transition:transform 0.3s ease;
+}
+
+.footer-links ul li.open > a span{
+    transform:rotate(180deg);
+}
+.footer-links ul li a span{
+    font-size:14px;
+    margin-left:18px;
+    position:relative;
+    top:-2px;
+}
+
+.footer-links ul li a:hover{
+    color:#1db192;
+}
+
+/* =========================
+   contact
+========================= */
+
+.footer-contact ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.footer-contact ul li{
+    color:#ffffff;
+    font-size:24px;
+    line-height:1.75;
+    margin-bottom:28px;
+    font-weight:400;
+}
+
+/* =========================
+   MAP
+========================= */
+
+.footer-map{
+    width:100%;
+    height:400px;
+    overflow:hidden;
+}
+
+.footer-map iframe{
+    width:100%;
+    height:100%;
+    border:0;
+}
+
+/* =========================
+   BOTTOM BAR
+========================= */
+
+.footer-bottom{
+    width:100%;
+    background:#31d66f;
+    text-align:center;
+    padding:18px 20px;
+    margin-top:28px;
+}
+
+.footer-bottom p{
+    color:#ffffff;
+    font-size:28px;
+    font-weight:400;
+    margin-bottom:0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1600px){
+
+    .footer-links h3,
+    .footer-contact h3{
+        font-size:48px;
+    }
+
+    .footer-about p,
+    .footer-contact ul li,
+    .footer-links ul li a{
+        font-size:22px;
+    }
+
+}
+
+@media(max-width:1400px){
+
+    .footer-row{
+        padding:0 40px 25px;
+    }
+
+    .footer-logo img{
+        width:360px;
+    }
+
+    .footer-links h3,
+    .footer-contact h3{
+        font-size:42px;
+    }
+
+}
+
+@media(max-width:1200px){
+
+    .footer-row{
+        row-gap:50px;
+    }
+
+    .footer-links h3,
+    .footer-contact h3{
+        font-size:36px;
+        margin-bottom:30px;
+    }
+
+    .footer-about p,
+    .footer-contact ul li,
+    .footer-links ul li a{
+        font-size:20px;
+    }
+
+}
+
+@media(max-width:991px){
+
+    .footer-dark-section{
+        padding-top:50px;
+    }
+
+    .footer-row{
+        padding:0 25px 25px;
+        row-gap:45px;
+    }
+
+    .footer-map{
+        height:350px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .footer-logo img{
+        width:300px;
+    }
+
+    .footer-about p{
+        font-size:18px;
+    }
+
+    .footer-links h3,
+    .footer-contact h3{
+        font-size:30px;
+    }
+
+    .footer-links ul li a,
+    .footer-contact ul li{
+        font-size:18px;
+    }
+
+    .footer-socials a{
+        font-size:42px;
+    }
+
+    .footer-bottom p{
+        font-size:22px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .footer-dark-section{
+        padding-top:45px;
+    }
+
+    .footer-row{
+        padding:0 18px 20px;
+    }
+
+    .footer-logo{
+        margin-bottom:24px;
+    }
+
+    .footer-logo img{
+        width:240px;
+    }
+
+    .footer-about p{
+        font-size:16px;
+        margin-bottom:30px;
+    }
+
+    .footer-socials{
+        gap:28px;
+    }
+
+    .footer-socials a{
+        font-size:34px;
+    }
+
+    .footer-links h3,
+    .footer-contact h3{
+        font-size:26px;
+        margin-bottom:24px;
+    }
+
+    .footer-links ul li{
+        margin-bottom:18px;
+    }
+
+    .footer-links ul li a,
+    .footer-contact ul li{
+        font-size:16px;
+        line-height:1.7;
+    }
+
+    .footer-map{
+        height:280px;
+    }
+
+    .footer-bottom{
+        padding:15px;
+    }
+
+    .footer-bottom p{
+        font-size:18px;
+    }
+
+}
+
+
+/* =========================
+   BUSINESS GROWTH BANNER
+========================= */
+
+.business-growth-banner{
+    position:relative;
+    width:100%;
+    height:710px;
+    overflow:hidden;
+    background:#071300;
+}
+
+/* =========================
+   BACKGROUND IMAGE
+========================= */
+
+.growth-banner-image{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+}
+
+.growth-banner-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transform:scale(1.02);
+}
+
+/* =========================
+   OVERLAY
+========================= */
+
+.growth-banner-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(5, 18, 0, 0.78);
+    z-index:2;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.growth-banner-content{
+    position:relative;
+    z-index:5;
+    padding:255px 70px 0;
+    max-width:1700px;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.growth-banner-content h2{
+    color:#ffffff;
+    font-size:92px;
+    line-height:1.05;
+    font-weight:700;
+    margin-bottom:34px;
+    letter-spacing:-2px;
+}
+
+/* =========================
+   PARAGRAPH
+========================= */
+
+.growth-banner-content p{
+    color:#ffffff;
+    font-size:34px;
+    line-height:1.65;
+    font-weight:400;
+    max-width:1720px;
+    margin-bottom:0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1600px){
+
+    .growth-banner-content h2{
+        font-size:78px;
+    }
+
+    .growth-banner-content p{
+        font-size:30px;
+    }
+
+}
+
+@media(max-width:1400px){
+
+    .business-growth-banner{
+        height:650px;
+    }
+
+    .growth-banner-content{
+        padding:220px 55px 0;
+    }
+
+    .growth-banner-content h2{
+        font-size:68px;
+    }
+
+    .growth-banner-content p{
+        font-size:26px;
+    }
+
+}
+
+@media(max-width:1200px){
+
+    .business-growth-banner{
+        height:600px;
+    }
+
+    .growth-banner-content{
+        padding:200px 45px 0;
+    }
+
+    .growth-banner-content h2{
+        font-size:58px;
+        margin-bottom:28px;
+    }
+
+    .growth-banner-content p{
+        font-size:22px;
+        line-height:1.7;
+    }
+
+}
+
+@media(max-width:991px){
+
+    .business-growth-banner{
+        height:560px;
+    }
+
+    .growth-banner-content{
+        padding:180px 30px 0;
+    }
+
+    .growth-banner-content h2{
+        font-size:48px;
+        line-height:1.12;
+    }
+
+    .growth-banner-content p{
+        font-size:19px;
+        line-height:1.8;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .business-growth-banner{
+        height:520px;
+    }
+
+    .growth-banner-content{
+        padding:160px 24px 0;
+    }
+
+    .growth-banner-content h2{
+        font-size:38px;
+        margin-bottom:22px;
+        letter-spacing:-1px;
+    }
+
+    .growth-banner-content p{
+        font-size:17px;
+        line-height:1.8;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .business-growth-banner{
+        height:auto;
+        min-height:460px;
+    }
+
+    .growth-banner-content{
+        padding:140px 18px 70px;
+    }
+
+    .growth-banner-content h2{
+        font-size:30px;
+        line-height:1.2;
+        margin-bottom:18px;
+    }
+
+    .growth-banner-content p{
+        font-size:16px;
+        line-height:1.85;
+    }
+
+}
+
+/* =========================
+   CONTACT HELP SECTION
+========================= */
+
+.contact-help-section{
+    width:100%;
+    background:#071300;
+    padding:12px 70px 22px;
+    overflow:hidden;
+}
+
+/* =========================
+   LEFT CONTENT
+========================= */
+
+.contact-help-content{
+    padding-right:50px;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.contact-help-content h2{
+    color:#96e8c4;
+    font-size:86px;
+    line-height:1.02;
+    font-weight:700;
+    margin-bottom:42px;
+    letter-spacing:-2px;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.contact-help-content p{
+    color:#ffffff;
+    font-size:33px;
+    line-height:1.7;
+    font-weight:400;
+    max-width:860px;
+    margin-bottom:90px;
+}
+
+/* =========================
+   INFO GRID
+========================= */
+
+.contact-info-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+.info-box{
+    display:flex;
+    align-items:flex-start;
+    gap:24px;
+    padding:28px 32px;
+    min-height:180px;
+}
+
+.border-left{
+    border-left:1px solid #96e8c4;
+}
+
+/* =========================
+   ICON
+========================= */
+
+.info-icon{
+    color:#96e8c4;
+    font-size:54px;
+    min-width:54px;
+    line-height:1;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.info-text h4{
+    color:#ffffff;
+    font-size:34px;
+    font-weight:700;
+    margin-bottom:10px;
+    line-height:1.2;
+}
+
+.info-text span{
+    color:#ffffff;
+    font-size:26px;
+    line-height:1.6;
+    font-weight:400;
+}
+
+/* =========================
+   SOCIAL
+========================= */
+
+.social-icons{
+    display:flex;
+    align-items:center;
+    gap:28px;
+    margin-top:28px;
+}
+
+.social-icons a{
+    color:#96e8c4;
+    font-size:44px;
+    transition:0.3s ease;
+}
+
+.social-icons a:hover{
+    color:#ffffff;
+}
+
+/* =========================
+   FORM WRAPPER
+========================= */
+
+.contact-form-wrapper{
+    background:#97e1b6;
+    border-radius:22px;
+    padding:36px 28px 28px;
+    max-width:560px;
+    margin:0 auto;
+}
+
+.contact-form-wrapper form{
+    display:grid;
+    gap:1.2rem;
+}
+
+/* =========================
+   FORM TITLE
+========================= */
+
+.contact-form-wrapper h3{
+    color:#000000;
+    font-size:44px;
+    line-height:1.1;
+    font-weight:700;
+    margin-bottom:28px;
+}
+
+/* =========================
+   FORM GROUP
+========================= */
+
+.form-group{
+    margin-bottom:0;
+}
+
+.form-group input,
+.form-group textarea{
+    display:block;
+    width:100%;
+    box-sizing:border-box;
+    border:none;
+    border-bottom:1px solid rgba(255,255,255,0.9);
+    background:transparent;
+    outline:none;
+    color:#000000;
+    font-size:24px;
+    font-weight:400;
+    line-height:1.4;
+    padding:16px 0 18px;
+    min-height:54px;
+}
+
+.form-group textarea{
+    height:auto;
+    min-height:140px;
+    resize:none;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder{
+    color:#4f6659;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.contact-btn{
+    width:100%;
+    height:74px;
+    border:none;
+    background:#ffffff;
+    color:#000000;
+    font-size:26px;
+    font-weight:500;
+    border-radius:6px;
+    transition:0.3s ease;
+}
+
+.contact-btn:hover{
+    background:#e9e9e9;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1600px){
+
+    .contact-help-content h2{
+        font-size:72px;
+    }
+
+    .contact-help-content p{
+        font-size:28px;
+    }
+
+    .contact-form-wrapper h3{
+        font-size:62px;
+    }
+
+}
+
+@media(max-width:1400px){
+
+    .contact-help-section{
+        padding:40px 45px 50px;
+    }
+
+    .contact-help-content h2{
+        font-size:62px;
+    }
+
+    .contact-help-content p{
+        font-size:24px;
+        margin-bottom:70px;
+    }
+
+    .info-text h4{
+        font-size:28px;
+    }
+
+    .info-text span{
+        font-size:22px;
+    }
+
+}
+
+@media(max-width:1200px){
+
+    .contact-help-content{
+        padding-right:10px;
+    }
+
+    .contact-help-content h2{
+        font-size:54px;
+    }
+
+    .contact-form-wrapper{
+        padding:45px 35px;
+    }
+
+    .contact-form-wrapper h3{
+        font-size:52px;
+    }
+
+}
+
+@media(max-width:991px){
+
+    .contact-help-section{
+        padding:50px 25px;
+    }
+
+    .contact-help-content{
+        margin-bottom:40px;
+    }
+
+    .contact-help-content h2{
+        font-size:46px;
+        line-height:1.15;
+    }
+
+    .contact-help-content p{
+        font-size:20px;
+        margin-bottom:50px;
+    }
+
+    .info-box{
+        min-height:auto;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .contact-help-content h2{
+        font-size:38px;
+    }
+
+    .contact-help-content p{
+        font-size:18px;
+        line-height:1.8;
+    }
+
+    .contact-info-grid{
+        grid-template-columns:1fr;
+    }
+
+    .border-left{
+        border-left:none;
+    }
+
+    .info-box{
+        padding:24px 0;
+    }
+
+    .contact-form-wrapper h3{
+        font-size:42px;
+    }
+
+    .form-group input,
+    .form-group textarea{
+        font-size:20px;
+    }
+
+    .contact-btn{
+        height:64px;
+        font-size:22px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .contact-help-section{
+        padding:45px 18px;
+    }
+
+    .contact-help-content h2{
+        font-size:30px;
+        margin-bottom:28px;
+        letter-spacing:-1px;
+    }
+
+    .contact-help-content p{
+        font-size:16px;
+        margin-bottom:40px;
+    }
+
+    .info-box{
+        gap:18px;
+    }
+
+    .info-icon{
+        font-size:36px;
+        min-width:36px;
+    }
+
+    .info-text h4{
+        font-size:22px;
+    }
+
+    .info-text span{
+        font-size:17px;
+    }
+
+    .social-icons{
+        gap:20px;
+        margin-top:18px;
+    }
+
+    .social-icons a{
+        font-size:30px;
+    }
+
+    .contact-form-wrapper{
+        padding:35px 22px;
+        border-radius:18px;
+    }
+
+    .contact-form-wrapper h3{
+        font-size:34px;
+        margin-bottom:35px;
+    }
+
+    .form-group{
+        margin-bottom:26px;
+    }
+
+    .form-group input,
+    .form-group textarea{
+        font-size:18px;
+        padding-bottom:14px;
+    }
+
+    .contact-btn{
+        height:58px;
+        font-size:20px;
+    }
+
+}
+
+
+</style>
+<link rel="stylesheet" href="typography.css">
+</head>
+
+<body>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid px-lg-5 px-4">
+
+        <!-- LOGO -->
+        <a class="navbar-brand" href="index.html">
+            <img src="mdsolutions.png" alt="logo">
+        </a>
+
+        <!-- MOBILE TOGGLE -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+
+            <ul class="navbar-nav align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" style="color:#1AAC8B;">
+                        Services
+                    </a>
+                    <ul class="dropdown-menu" style="background-color:#000; border:none;">
+                        <li><a class="dropdown-item" href="seo.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">SEO</a></li>
+                        <li><a class="dropdown-item" href="ppc.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">PPC</a></li>
+                        <li><a class="dropdown-item" href="social-media-marketing.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Social Media Marketing</a></li>
+                        <li><a class="dropdown-item" href="content-marketing.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Content Marketing</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="locations.html" data-bs-toggle="dropdown">
+                        Locations
+                    </a>
+                    <ul class="dropdown-menu" style="background-color:#000; border:none;">
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-newyork.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In New York</a></li>
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-texas.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In Texas</a></li>
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-florida.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In Florida</a></li>
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-california.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In California</a></li>
+                        <li><a class="dropdown-item" href="digital-marketing-agency-in-washington.html" style="color:#1AAC8B;" onmouseover="this.style.backgroundColor='#111'" onmouseout="this.style.backgroundColor='transparent'">Digital Marketing Agency In Washington</a></li>
+                    </ul>
+                </li>
+
+                <!-- <li class="nav-item">
+                    <a class="nav-link" href="blogs.html">Blogs</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                </li> -->
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about-us.html">About Us</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- BUTTON -->
+        <a href="contact-us.html" class="call-btn d-none d-lg-inline-block">
+            Book A Call
+        </a>
+
+    </div>
+</nav>
+
+
+
+<!-- =========================
+     BUSINESS GROWTH BANNER
+========================= -->
+
+<section class="business-growth-banner">
+
+    <!-- BACKGROUND IMAGE -->
+    <div class="growth-banner-image">
+
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop" alt="">
+
+    </div>
+
+    <!-- DARK OVERLAY -->
+    <div class="growth-banner-overlay"></div>
+
+    <!-- CONTENT -->
+    <div class="container-fluid">
+
+        <div class="growth-banner-content">
+
+            <h2>
+                To grow your small business
+            </h2>
+
+            <p>
+                Looking for a Digital Marketing Solution in New York who are experienced,
+                within your budget and able to provide the dedication and results
+                your business deserves as it grows?
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT HELP SECTION
+========================= -->
+
+<section class="contact-help-section">
+
+    <div class="container-fluid">
+
+        <div class="row g-5 align-items-stretch">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-xl-6 col-lg-6">
+
+                <div class="contact-help-content">
+
+                    <!-- HEADING -->
+                    <h2>
+                        We always ready to help you
+                        <br>
+                        and answer question
+                    </h2>
+
+                    <!-- DESCRIPTION -->
+                    <p>
+                        Looking for a Digital Marketing Solution in New York who
+                        are experienced, within your budget and able to provide
+                        the dedication and results your business deserves as it
+                        grows?
+                    </p>
+
+                    <!-- INFO GRID -->
+                    <div class="contact-info-grid">
+
+                        <!-- PHONE -->
+                        <div class="info-box">
+
+                            <div class="info-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+
+                            <div class="info-text">
+
+                                <h4>
+                                    Phone Number
+                                </h4>
+
+                                <span>
+                                    +17123562142
+                                </span>
+
+                            </div>
+
+                        </div>
+                        <!-- EMAIL -->
+                        <div class="info-box border-left">
+
+                            <div class="info-icon">
+                                <i class="fas fa-envelope-open-text"></i>
+                            </div>
+
+                            <div class="info-text"><h4>
+                                    Email
+                                </h4>
+
+                                <span>
+                                    info@mdservicessolutions.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <!-- LOCATION -->
+                        <div class="info-box">
+
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+
+                            <div class="info-text">
+
+                                <h4>
+                                    Location
+                                </h4>
+
+                                <span>
+                                    8646 18th Ave #3 Brooklyn NY 11214
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <!-- SOCIAL -->
+                        <!-- <div class="info-box border-left">
+
+                            <div class="info-text social-text">
+
+                                <h4>
+                                    Social Network
+                                </h4>
+
+                                <div class="social-icons">
+
+                                    <a href="#">
+                                        <i class="fab fa-facebook"></i>
+                                    </a>
+
+                                    <a href="#">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+
+                                    <a href="#">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div> -->
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT FORM -->
+            <div class="col-xl-6 col-lg-6">
+
+                <div class="contact-form-wrapper">
+
+                    <h3>
+                        Get In Touch
+                    </h3>
+
+                    <form>
+
+                        <!-- NAME -->
+                        <div class="form-group">
+
+                            <input type="text" placeholder="Name">
+
+                        </div>
+
+                        <!-- PHONE -->
+                        <div class="form-group">
+
+                            <input type="text" placeholder="Phone Number">
+
+                        </div>
+
+                        <!-- EMAIL -->
+                        <div class="form-group">
+
+                            <input type="email" placeholder="Email">
+
+                        </div>
+
+                        <!-- MESSAGE -->
+                        <div class="form-group">
+
+                            <textarea placeholder="Message"></textarea>
+
+                        </div>
+
+                        <!-- BUTTON -->
+                        <button type="submit" class="contact-btn">
+                            Send
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER SECTION
+========================= -->
+
+<footer class="footer-dark-section">
+
+    <!-- BACKGROUND SHAPE -->
+    <div class="footer-shape">
+        <img src="https://i.imgur.com/2wYQZ6v.png" alt="">
+    </div>
+
+    <div class="container-fluid">
+
+        <div class="row footer-row">
+
+            <!-- FOOTER ABOUT -->
+            <div class="col-xl-4 col-lg-4 col-md-6">
+
+                <div class="footer-about">
+
+                    <!-- LOGO -->
+                    <a href="index.html" class="footer-logo">
+                        <img src="mdsolutions.png" alt="">
+                    </a>
+
+                    <!-- TEXT -->
+                    <p>
+                        Summarize your business so the
+                        visitor can learn about your offerings
+                        from any page on your website.
+                    </p>
+
+                    <!-- SOCIAL -->
+                    <!-- <div class="footer-socials">
+
+                        <a href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+
+                    </div> -->
+
+                </div>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="col-xl-2 col-lg-3 col-md-6">
+
+                <div class="footer-links">
+
+                    <h3>
+                        Quick Links
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html" class="active">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Services
+                                <span><i class="fas fa-chevron-down"></i></span>
+                            </a>
+                            <ul class="footer-submenu">
+                                <li><a href="seo.html">SEO</a></li>
+                                <li><a href="ppc.html">PPC</a></li>
+                                <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                                <li><a href="content-marketing.html">Content Marketing</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="locations.html">
+                                Locations
+                                <span><i class="fas fa-chevron-down"></i></span>
+                            </a>
+                            <ul class="footer-submenu">
+                                <li><a href="digital-marketing-agency-in-newyork.html">Digital Marketing Agency In New York</a></li>
+                                <li><a href="digital-marketing-agency-in-texas.html">Digital Marketing Agency In Texas</a></li>
+                                <li><a href="digital-marketing-agency-in-florida.html">Digital Marketing Agency In Florida</a></li>
+                                <li><a href="digital-marketing-agency-in-california.html">Digital Marketing Agency In California</a></li>
+                                <li><a href="digital-marketing-agency-in-washington.html">Digital Marketing Agency In Washington</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- <li>
+                            <a href="blogs.html">
+                                Blogs
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="portfolio.html">
+                                Portfolio
+                            </a>
+                        </li> -->
+
+                        <li>
+                            <a href="about-us.html">
+                                About Us
+                            </a>
+                        </li>
+                        <li>
+                            <a href="term-and-conditions.html">
+                                Terms and Conditions
+                            </a>
+                        </li>
+                        <li>
+                            <a href="privacy-policy.html">
+                                Privacy Policy
+                            </a>
+                        </li>
+                        <li>
+                            <a href="refund-policy.html">
+                                Refund Policy
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- contact -->
+            <div class="col-xl-3 col-lg-5 col-md-6">
+
+                <div class="footer-contact">
+
+                    <h3>
+                        Get In Touch
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            Email: info@mdservicessolutions.com
+
+                        </li>
+
+                        <li>
+                            Phone: +17123562142
+                        </li>
+
+                        <li>
+                            Location: 8646 18th Ave #3 Brooklyn NY 11214
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- MAP -->
+            <div class="col-xl-3 col-lg-12 col-md-6">
+
+                <div class="footer-map">
+
+                  <iframe
+    src="https://maps.google.com/maps?q=18904%20Longhouge%20PL%20Leesburg,%20VA%2020176&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    allowfullscreen=""
+    loading="lazy">
+</iframe>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+
+        <p>
+            © All Rights Reserved. | Designed by <a href="https://zulqarnainabbass.com" target="_blank">ZA Digital Agency</a>
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+const footerDropdownLinks = document.querySelectorAll('.footer-links > ul > li > a');
+footerDropdownLinks.forEach(link => {
+    const submenu = link.nextElementSibling;
+    if (submenu?.classList.contains('footer-submenu')) {
+        link.addEventListener('click', event => {
+            event.preventDefault();
+            const parentLi = link.parentElement;
+            const isOpen = parentLi.classList.contains('open');
+
+            document.querySelectorAll('.footer-links li.open').forEach(item => {
+                if (item !== parentLi) item.classList.remove('open');
+            });
+
+            parentLi.classList.toggle('open', !isOpen);
+        });
+    }
+});
+</script>
+
+</body>
+</html>
